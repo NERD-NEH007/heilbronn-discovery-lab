@@ -100,7 +100,7 @@ The PDFs in `papers/` are the versions first released here. The current version 
 8. Heilbronn optima as area-constraint stress frameworks: text to follow. SHA-256 fingerprints of the manuscript are
    deposited on Zenodo: v1 https://doi.org/10.5281/zenodo.24485369, v2 https://doi.org/10.5281/zenodo.24497922.
 9. The second variation of the smallest ear of a polygon.
-   Zenodo: https://doi.org/10.5281/zenodo.24617074 (`papers/ear_second_variation.pdf`)
+   Zenodo: https://doi.org/10.5281/zenodo.24697917 (version 2, with its figure script; version 1: https://doi.org/10.5281/zenodo.24617074) (`papers/ear_second_variation.pdf`)
    Near the regular n-gon, on a slice transverse to its affine orbit, the minimum ear area divided by the polygon
    area decreases at least quadratically, with an explicit coefficient for n ≥ 6 and a closed form for n = 7; a
    quantitative refinement of the Gronchi–Longinetti inequality.
