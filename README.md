@@ -17,7 +17,7 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | triangle, n = 9 | 43/784 | proved (computer-assisted), unique up to affine maps; trace independently replayed (Sudermann-Merx, 19 November 2026) | — | [10.5281/zenodo.24563442](https://doi.org/10.5281/zenodo.24563442) (v3, erratum) | [10.5281/zenodo.24331022](https://doi.org/10.5281/zenodo.24331022) |
 | triangle, n = 10 | δ₁₀ = 0.0433767406780570017601… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, June 2007); independent replays welcome | — | [10.5281/zenodo.24426068](https://doi.org/10.5281/zenodo.24426068) | [10.5281/zenodo.24426026](https://doi.org/10.5281/zenodo.24426026) |
 | disk, n = 8 | ½ sin(π/7) ≈ 0.216942 (unit radius) | proved (computer-assisted), equality only for the regular heptagon plus its center | T. Stead's Lean-verified F₈ < 80001/10⁶ (rebuilt and axiom-audited) | [10.5281/zenodo.24616992](https://doi.org/10.5281/zenodo.24616992) (v2) | [10.5281/zenodo.24618238](https://doi.org/10.5281/zenodo.24618238) (v2) |
-| disk, n = 9 | ≈ 0.17376375250860272 (unit radius) | proved (computer-assisted), unique up to rotation and reflection; the production receipt is matched obligation by obligation by an independent checker, and the released package replays it | T. Stead's Lean-verified F₈ (rebuilt and axiom-audited); the anchored constants of paper 11 | [10.5281/zenodo.24628156](https://doi.org/10.5281/zenodo.24628156) | [10.5281/zenodo.24628173](https://doi.org/10.5281/zenodo.24628173) |
+| disk, n = 9 | ≈ 0.17376375250860272 (unit radius) | proved (computer-assisted), unique up to rotation and reflection; the production receipt is matched obligation by obligation by an independent checker, and the released package replays it | T. Stead's Lean-verified F₈ (rebuilt and axiom-audited); the anchored constants of paper 11 | [10.5281/zenodo.24697032](https://doi.org/10.5281/zenodo.24697032) (v2) | [10.5281/zenodo.24628173](https://doi.org/10.5281/zenodo.24628173) |
 | any convex region, n = 9 | smallest triangle < 13/200 of the points' own hull area | proved (computer-assisted); upper bound, the exact value is open | T. Stead's Lean-verified F₈; the anchored constants of paper 11 | [10.5281/zenodo.24696958](https://doi.org/10.5281/zenodo.24696958) (v2) | in the paper record |
 | three dimensions, n = 6 | smallest tetrahedron / own hull volume = 2/√3 − 1 | proved, unique up to affine maps (octahedral hull); n = 7 and 8 determined in the same paper (computer-assisted) | — | [10.5281/zenodo.24667060](https://doi.org/10.5281/zenodo.24667060) | in the paper record |
 
@@ -105,7 +105,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
    area decreases at least quadratically, with an explicit coefficient for n ≥ 6 and a closed form for n = 7; a
    quantitative refinement of the Gronchi–Longinetti inequality.
 10. **Nine points in a disk: Heilbronn's problem and exact pair-marginal certificates.** (`papers/heilbronn_disk9.pdf`)
-    Zenodo: https://doi.org/10.5281/zenodo.24628156 (paper); verification programs, data and receipts:
+    Zenodo: https://doi.org/10.5281/zenodo.24697032 (paper, version 2; version 1: https://doi.org/10.5281/zenodo.24628156);
+    verification programs, data and receipts:
     https://doi.org/10.5281/zenodo.24628173 (dataset). Priority digest: https://doi.org/10.5281/zenodo.24618958
     Result: for nine points in the closed unit disk the largest possible minimum triangle area is
     ≈ 0.17376375250860272, attained by one configuration up to rotation and reflection (first found by D. Cantrell,
