@@ -124,8 +124,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
     Zenodo: https://doi.org/10.5281/zenodo.24593762
 15. **Sharp area-deficit stability for polygons in the unit disk.** Zenodo: https://doi.org/10.5281/zenodo.24638321
     (version 2; version 1: https://doi.org/10.5281/zenodo.24629215)
-16. **The sharp area envelope for inward vertices of disk polygons.** Zenodo: https://doi.org/10.5281/zenodo.24697076
-    (version 2; version 1: https://doi.org/10.5281/zenodo.24639388)
+16. **The sharp area envelope for inward vertices of disk polygons.** Zenodo: https://doi.org/10.5281/zenodo.24697814
+    (version 3; version 1: https://doi.org/10.5281/zenodo.24639388)
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
