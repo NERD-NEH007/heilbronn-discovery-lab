@@ -122,8 +122,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
     (version 2; version 1: https://doi.org/10.5281/zenodo.24662256). Exact own-hull values in three dimensions.
 14. **Near-regular polygons in a disk: an explicit stability bound for the inscribed-polygon inequality.**
     Zenodo: https://doi.org/10.5281/zenodo.24593762
-15. **Sharp area-deficit stability for polygons in the unit disk.** Zenodo: https://doi.org/10.5281/zenodo.24638321
-    (version 2; version 1: https://doi.org/10.5281/zenodo.24629215)
+15. **Sharp area-deficit stability for polygons in the unit disk.** Zenodo: https://doi.org/10.5281/zenodo.24697872
+    (version 3; version 1: https://doi.org/10.5281/zenodo.24629215)
 16. **The sharp area envelope for inward vertices of disk polygons.** Zenodo: https://doi.org/10.5281/zenodo.24697814
     (version 3; version 1: https://doi.org/10.5281/zenodo.24639388)
 
