@@ -18,7 +18,7 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | triangle, n = 10 | δ₁₀ = 0.0433767406780570017601… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, June 2007); independent replays welcome | — | [10.5281/zenodo.24705730](https://doi.org/10.5281/zenodo.24705730) (v1.1) | [10.5281/zenodo.24426026](https://doi.org/10.5281/zenodo.24426026) |
 | disk, n = 8 | ½ sin(π/7) ≈ 0.216942 (unit radius) | proved (computer-assisted), equality only for the regular heptagon plus its center | T. Stead's Lean-verified F₈ < 80001/10⁶ (rebuilt and axiom-audited) | [10.5281/zenodo.24616992](https://doi.org/10.5281/zenodo.24616992) (v2) | [10.5281/zenodo.24618238](https://doi.org/10.5281/zenodo.24618238) (v2) |
 | disk, n = 9 | ≈ 0.17376375250860272 (unit radius) | proved (computer-assisted), unique up to rotation and reflection; the production receipt is matched obligation by obligation by an independent checker, and the released package replays it | T. Stead's Lean-verified F₈ (rebuilt and axiom-audited); the anchored constants of paper 11 | [10.5281/zenodo.24697754](https://doi.org/10.5281/zenodo.24697754) (v3) | [10.5281/zenodo.24628173](https://doi.org/10.5281/zenodo.24628173) |
-| any convex region, n = 9 | smallest triangle < 13/200 of the points' own hull area | proved (computer-assisted); upper bound, the exact value is open | T. Stead's Lean-verified F₈; the anchored constants of paper 11 | [10.5281/zenodo.24697668](https://doi.org/10.5281/zenodo.24697668) (v3) | in the paper record |
+| any convex region, n = 9 | smallest triangle < 13/200 of the points' own hull area | proved (computer-assisted); upper bound, the exact value is open | T. Stead's Lean-verified F₈; the anchored constants of paper 11 | [10.5281/zenodo.24705793](https://doi.org/10.5281/zenodo.24705793) (v3.1) | in the paper record |
 | three dimensions, n = 6 | smallest tetrahedron / own hull volume = 2/√3 − 1 | proved, unique up to affine maps (octahedral hull); n = 7 and 8 determined in the same paper (computer-assisted) | — | [10.5281/zenodo.24703842](https://doi.org/10.5281/zenodo.24703842) (v3) | in the paper record |
 
 Values in the triangle are the minimum area divided by the area of the triangle. Priority digests (hash commitments
@@ -120,7 +120,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
     version 1: https://doi.org/10.5281/zenodo.24619302);
     case checks, verification programs and receipts: https://doi.org/10.5281/zenodo.24619508 (dataset).
 12. **A 13/200 upper bound for the nine-point Heilbronn problem in convex regions.**
-    Zenodo: https://doi.org/10.5281/zenodo.24697668 (paper, version 3, with its exact replay archive and checker;
+    Zenodo: https://doi.org/10.5281/zenodo.24705793 (paper, version 3.1, with its exact replay archive, checker and the
+    13/200 sandbox explorer; version 3: https://doi.org/10.5281/zenodo.24697668;
     version 1: https://doi.org/10.5281/zenodo.24657329).
     Result: for nine points with positive hull area, the smallest triangle is strictly below 13/200 of the hull area.
 13. **Small tetrahedra spanned by six, seven, and eight points.** Zenodo: https://doi.org/10.5281/zenodo.24703842
