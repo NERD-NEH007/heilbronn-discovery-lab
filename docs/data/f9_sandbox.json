@@ -1,0 +1,485 @@
+{
+ "generated": "2026-11-30",
+ "name": "f9_sandbox",
+ "payload": {
+  "D": {
+   "cantrell": 0.06406475,
+   "footHTML": "Ethan Hendren, &ldquo;A 13/200 Upper Bound for the Nine-Point Heilbronn Problem in Convex Regions&rdquo; (<a href=\"https://doi.org/10.5281/zenodo.24657328\">doi:10.5281/zenodo.24657328</a>). Presets from &ldquo;Nine points in a disk&rdquo; (<a href=\"https://doi.org/10.5281/zenodo.24628155\">doi:10.5281/zenodo.24628155</a>) and the nine-point triangle paper (<a href=\"https://doi.org/10.5281/zenodo.24247460\">doi:10.5281/zenodo.24247460</a>). This page works offline and loads nothing from the network.",
+   "ledger": [
+    {
+     "h": 3,
+     "how": "Retaining the hull triangle and its five interior sites, the anchored occupancy charges give hull area at least 18 times the least triangle area; 18 &gt; 200/13.",
+     "status": "proved by hand",
+     "where": "Section 2"
+    },
+    {
+     "h": 4,
+     "how": "Either diagonal divides the five interior sites; the occupancy charge sums 19, 86/5 and 81/5 each exceed 200/13.",
+     "status": "proved by hand",
+     "where": "Section 2"
+    },
+    {
+     "h": 5,
+     "how": "A finite sign cover from deleting a hull tip: 556 initial branches; 440 close directly and 116 refine to 4,714 complete sign assignments, all closed by rational contradictions.",
+     "status": "computer-assisted (exact certificates)",
+     "where": "Sections 3&ndash;5, Table 1"
+    },
+    {
+     "h": 6,
+     "how": "472 initial branches: 1 direct, 3 empty, 7,909 refinements, of which 7,846 close with magnitude rows, 49 with mixed envelopes and 14 with feedback.",
+     "status": "computer-assisted (exact certificates)",
+     "where": "Sections 3&ndash;5, Table 1"
+    },
+    {
+     "h": 7,
+     "how": "11,784 complete sign branches, all accounted for; a consolidated replay checks 35 jobs with the optimizer disabled.",
+     "status": "computer-assisted (exact certificates)",
+     "where": "Sections 3&ndash;5, Table 1"
+    },
+    {
+     "h": 8,
+     "how": "120 compatible signatures modulo the dihedral action give 11 representatives, all excluded; no coordinate-grid search.",
+     "status": "computer-assisted (exact certificates)",
+     "where": "Sections 3&ndash;5, Table 1"
+    },
+    {
+     "h": 9,
+     "how": "The least triangle is at most the least ear, and the ear inequality of Gronchi and Longinetti gives (4/9) sin<sup>2</sup>(&pi;/9) &lt; 1936/35721 &lt; 13/200.",
+     "status": "proved by hand",
+     "where": "Section 2"
+    }
+   ],
+   "presets": [
+    {
+     "P": [
+      [
+       [
+        "3028502315992082604266116445522064874795768017928829731",
+        "5000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "-378866019012689308032901762484484613567470198708219389",
+        "500000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "1",
+        "1"
+       ],
+       [
+        "0",
+        "1"
+       ]
+      ],
+      [
+       [
+        "830901359160822578356790168151822096209428981594579409",
+        "1000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "5564197438487402570694676079546957507786005779350999471",
+        "10000000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "-6432295794268527257020949636869257735557013614442267039",
+        "10000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "1914183422752300794908033745003760308221021312323539507",
+        "2500000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "-2453224471253044429087876640247088866404500161639297767",
+        "2500000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "385073244893671074221609366499731027986411834969802661",
+        "2000000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "-3541119204264640651776391767773788521447524223762319521",
+        "5000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "-3529939770192709420586503831375859254920688003202877213",
+        "5000000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "816602716118390022560049912369303568715053302642525419",
+        "10000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "9666242768569134340196264275091273769689797859930667821",
+        "10000000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "-195040465528233570171089823355215427387129424805003389",
+        "1000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "-592737371275424466907383422401646042266165953915860527",
+        "10000000000000000000000000000000000000000000000000000000"
+       ]
+      ],
+      [
+       [
+        "-1084245518912801738109751370093913719626994521336407741",
+        "10000000000000000000000000000000000000000000000000000000"
+       ],
+       [
+        "-9941046808798231852757281749332153620566490309064145329",
+        "10000000000000000000000000000000000000000000000000000000"
+       ]
+      ]
+     ],
+     "Pf": [
+      [
+       "0.6057004631984165",
+       "-0.7577320380253786"
+      ],
+      [
+       "1.0",
+       "0.0"
+      ],
+      [
+       "0.8309013591608225",
+       "0.5564197438487403"
+      ],
+      [
+       "-0.6432295794268528",
+       "0.7656733691009203"
+      ],
+      [
+       "-0.9812897885012177",
+       "0.19253662244683553"
+      ],
+      [
+       "-0.7082238408529281",
+       "-0.7059879540385419"
+      ],
+      [
+       "0.081660271611839",
+       "0.9666242768569134"
+      ],
+      [
+       "-0.19504046552823356",
+       "-0.05927373712754245"
+      ],
+      [
+       "-0.10842455189128017",
+       "-0.9941046808798232"
+      ]
+     ],
+     "h": 8,
+     "key": "disk",
+     "label": "Disk-nine optimum",
+     "note": "The proved optimal configuration for nine points in a disk (exact certificate center, from the data of &ldquo;Nine points in a disk&rdquo;, <a href=\"https://doi.org/10.5281/zenodo.24628155\">doi:10.5281/zenodo.24628155</a>). It is optimal for the disk problem, not for this one; here it is a starting placement. Hull size 8; ratio &asymp; 0.0629054729."
+    },
+    {
+     "P": [
+      [
+       [
+        "7",
+        "8"
+       ],
+       [
+        "0",
+        "1"
+       ]
+      ],
+      [
+       [
+        "0",
+        "1"
+       ],
+       [
+        "1",
+        "8"
+       ]
+      ],
+      [
+       [
+        "1",
+        "8"
+       ],
+       [
+        "7",
+        "8"
+       ]
+      ],
+      [
+       [
+        "0",
+        "1"
+       ],
+       [
+        "25",
+        "28"
+       ]
+      ],
+      [
+       [
+        "3",
+        "28"
+       ],
+       [
+        "0",
+        "1"
+       ]
+      ],
+      [
+       [
+        "25",
+        "28"
+       ],
+       [
+        "3",
+        "28"
+       ]
+      ],
+      [
+       [
+        "3",
+        "7"
+       ],
+       [
+        "11",
+        "28"
+       ]
+      ],
+      [
+       [
+        "11",
+        "28"
+       ],
+       [
+        "5",
+        "28"
+       ]
+      ],
+      [
+       [
+        "5",
+        "28"
+       ],
+       [
+        "3",
+        "7"
+       ]
+      ]
+     ],
+     "Pf": [
+      [
+       "0.875",
+       "0.0"
+      ],
+      [
+       "0.0",
+       "0.125"
+      ],
+      [
+       "0.125",
+       "0.875"
+      ],
+      [
+       "0.0",
+       "0.8928571428571429"
+      ],
+      [
+       "0.10714285714285714",
+       "0.0"
+      ],
+      [
+       "0.8928571428571429",
+       "0.10714285714285714"
+      ],
+      [
+       "0.42857142857142855",
+       "0.39285714285714285"
+      ],
+      [
+       "0.39285714285714285",
+       "0.17857142857142858"
+      ],
+      [
+       "0.17857142857142858",
+       "0.42857142857142855"
+      ]
+     ],
+     "exact": [
+      "2",
+      "35"
+     ],
+     "h": 6,
+     "key": "tri9",
+     "label": "Triangle-nine optimum",
+     "note": "The proved optimal configuration for nine points in a triangle (Theorem 1.1 of the nine-point triangle paper, <a href=\"https://doi.org/10.5281/zenodo.24247460\">doi:10.5281/zenodo.24247460</a>). It is optimal in the triangle, not for this problem. Hull size 6; ratio exactly 2/35."
+    },
+    {
+     "P": [
+      [
+       [
+        "1",
+        "1"
+       ],
+       [
+        "0",
+        "1"
+       ]
+      ],
+      [
+       [
+        "6899914937159737",
+        "9007199254740992"
+       ],
+       [
+        "1447429019731335",
+        "2251799813685248"
+       ]
+      ],
+      [
+       [
+        "1564083736468707",
+        "9007199254740992"
+       ],
+       [
+        "8870359658994711",
+        "9007199254740992"
+       ]
+      ],
+      [
+       [
+        "-2251799813685247",
+        "4503599627370496"
+       ],
+       [
+        "7800463371553963",
+        "9007199254740992"
+       ]
+      ],
+      [
+       [
+        "-8463998673628443",
+        "9007199254740992"
+       ],
+       [
+        "770160895017343",
+        "2251799813685248"
+       ]
+      ],
+      [
+       [
+        "-2115999668407111",
+        "2251799813685248"
+       ],
+       [
+        "-1540321790034685",
+        "4503599627370496"
+       ]
+      ],
+      [
+       [
+        "-1125899906842625",
+        "2251799813685248"
+       ],
+       [
+        "-7800463371553961",
+        "9007199254740992"
+       ]
+      ],
+      [
+       [
+        "1564083736468703",
+        "9007199254740992"
+       ],
+       [
+        "-1108794957374339",
+        "1125899906842624"
+       ]
+      ],
+      [
+       [
+        "6899914937159735",
+        "9007199254740992"
+       ],
+       [
+        "-5789716078925343",
+        "9007199254740992"
+       ]
+      ]
+     ],
+     "Pf": [
+      [
+       "1.0",
+       "0.0"
+      ],
+      [
+       "0.766044443118978",
+       "0.6427876096865393"
+      ],
+      [
+       "0.17364817766693041",
+       "0.984807753012208"
+      ],
+      [
+       "-0.4999999999999998",
+       "0.8660254037844387"
+      ],
+      [
+       "-0.9396926207859083",
+       "0.3420201433256689"
+      ],
+      [
+       "-0.9396926207859084",
+       "-0.34202014332566866"
+      ],
+      [
+       "-0.5000000000000004",
+       "-0.8660254037844385"
+      ],
+      [
+       "0.17364817766692997",
+       "-0.9848077530122081"
+      ],
+      [
+       "0.7660444431189778",
+       "-0.6427876096865396"
+      ]
+     ],
+     "h": 9,
+     "key": "nonagon",
+     "label": "Regular nonagon",
+     "note": "The nine vertices of a regular nonagon (hull size 9). Its least triangle is an ear; ratio &asymp; 0.0519901238, which is (4/9) sin<sup>2</sup>(&pi;/9) to floating-point precision."
+    }
+   ],
+   "statusHTML": "<span class=\"chip\">proved, computer-assisted</span> <span class=\"chip open\"><i>F</i><sub>9</sub>: open</span> <b>Theorem 1, in the paper's words (abstract):</b> &ldquo;For nine planar points whose convex hull has positive area, some triangle formed by the points has area strictly less than 13/200 of the hull area.&rdquo; Theorem 1 adds: &ldquo;Moreover, the supremum defining <i>F</i><sub>9</sub> is attained, so <i>F</i><sub>9</sub> &lt; 13/200.&rdquo; &ldquo;We leave the optimum and its equality classification open.&rdquo;<br><span class=\"small\">Status (from the paper): &ldquo;Proved, computer-assisted: hull sizes three, four and nine by hand, five through eight by exact certificates from one checker implementation, replayed on a separate computer (review bundle; release-archive replay pending).&rdquo;</span><br><span class=\"small\">For comparison, the paper notes that Stead's catalog credits David Cantrell with a construction whose least-triangle ratio is approximately 0.06406475. This is a lower-bound construction, and the calculation here does not settle optimality.</span><br><span class=\"small\">Paper and replay files: <a href=\"https://doi.org/10.5281/zenodo.24657328\">doi:10.5281/zenodo.24657328</a> &middot; Author: Ethan Hendren</span>"
+  }
+ },
+ "register": [
+  "R-126"
+ ],
+ "rule": "Only proved and published results; every source is a published Zenodo record (DOI) whose file md5 matches the record.",
+ "sha256": "2e7ad73903c5c2efc32ef7fc9dd1bc83dbe6b34b6901202ceeb9e6ea3f9ad9d8",
+ "sha256_of": "canonical JSON of payload (sorted keys, no spaces, UTF-8)",
+ "sources": [
+  {
+   "doi": "10.5281/zenodo.24705793",
+   "file": "the_13_200_sandbox_explorer.html",
+   "md5": "93a7af69abc0c5a5d20f35c1503fdac3"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24657328"
+  }
+ ]
+}

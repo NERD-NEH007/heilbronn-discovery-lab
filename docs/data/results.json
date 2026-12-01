@@ -1,0 +1,195 @@
+{
+ "generated": "2026-11-30",
+ "name": "results",
+ "payload": [
+  {
+   "concept_doi": "10.5281/zenodo.24235151",
+   "container": "triangle",
+   "explorer": "triangle_8_9_10",
+   "id": "triangle-8",
+   "n": 8,
+   "register": [
+    "R-089"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24703908",
+    "file": "heilbronn_tri8.pdf",
+    "md5": "a41d4955c8bc55e91bfb8e3648a37e97"
+   },
+   "statement": "The value is attained only by the known configuration and its images under the six affine symmetries of the triangle.",
+   "status": "proved, computer-assisted",
+   "value": "2*theta = 0.0677892132541972123588..., theta the unique real root of 1216512 t^7 + 1022976 t^6 - 2745456 t^5 + 2218730 t^4 + 32206304 t^3 - 19148615 t^2 + 3156103 t - 86233"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24247460",
+   "container": "triangle",
+   "explorer": "triangle_8_9_10",
+   "id": "triangle-9",
+   "n": 9,
+   "register": [
+    "R-073"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24563442",
+    "file": "heilbronn_tri9.pdf",
+    "md5": "6d64e2b4070f4d12d5fdd2934dcb710d"
+   },
+   "statement": "Equality holds only for the listed rational configuration up to affine symmetries of the container and relabeling.",
+   "status": "proved, computer-assisted",
+   "value": "43/784 (exact)"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24426067",
+   "container": "triangle",
+   "explorer": "triangle_8_9_10",
+   "id": "triangle-10",
+   "n": 10,
+   "register": [
+    "R-074"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24426068",
+    "file": "heilbronn_tri10.pdf",
+    "md5": "94f2be89174a5f78e2a8e556d445757d"
+   },
+   "statement": "Equality holds only for this configuration, up to affine symmetries of the container and relabeling.",
+   "status": "proved, computer-assisted",
+   "value": "delta_10 = 0.0433767406780570017601..., proved interval 0.04337674067805700176018979456740 < delta_10 < 0.04337674067805700176018979456784"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24628155",
+   "container": "unit disk",
+   "explorer": "nine_points_disk",
+   "id": "disk-9",
+   "n": 9,
+   "register": [
+    "R-088"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24697754",
+    "file": "nine_points_disk_explorer.html",
+    "md5": "a9f0ddd3f7ab1052b8e331bf5d2a8550"
+   },
+   "statement": "Equality holds exactly when the nine points, as an unordered set, are P* up to rotation and reflection about the center.",
+   "status": "proved, computer-assisted",
+   "value": "u*/2 = 0.17376375250860271955... (least triangle area, unit disk)"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24657328",
+   "container": "convex hull (own-hull normalization)",
+   "explorer": "f9_sandbox",
+   "id": "own-hull-9-bound",
+   "n": 9,
+   "register": [
+    "R-126"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24697668",
+    "file": "f9_bound.pdf",
+    "md5": "0b6b1d08c0c0abe69437a0c7e1484bc7"
+   },
+   "statement": "For nine planar points whose convex hull has positive area, some triangle formed by the points has area strictly less than 13/200 of the hull area.",
+   "status": "Proved, computer-assisted: hull sizes three, four and nine by hand, five through eight by exact certificates from one checker implementation, replayed on a separate computer (review bundle; release-archive replay pending).",
+   "value": "F9 < 13/200 (strict upper bound; the exact value F9 is open)"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24662255",
+   "container": "convex hull, three dimensions (own-hull normalization)",
+   "explorer": "small_tetrahedra",
+   "id": "tetrahedra-6",
+   "n": 6,
+   "register": [
+    "R-143"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24703842",
+    "file": "small_tetrahedra_6_7_8_explorer.html",
+    "md5": "291f2e94323ff8558396f738e2dc2e2f"
+   },
+   "statement": "Least tetrahedron volume divided by hull volume; the maximizing point set is unique up to invertible affine maps and relabeling.",
+   "status": "proved",
+   "value": "2/√3 − 1 ≈ 0.15470053837925153"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24662255",
+   "container": "convex hull, three dimensions (own-hull normalization)",
+   "explorer": "small_tetrahedra",
+   "id": "tetrahedra-7",
+   "n": 7,
+   "register": [
+    "R-144"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24703842",
+    "file": "small_tetrahedra_6_7_8_explorer.html",
+    "md5": "291f2e94323ff8558396f738e2dc2e2f"
+   },
+   "statement": "Least tetrahedron volume divided by hull volume; the maximizing point set is unique up to invertible affine maps and relabeling.",
+   "status": "proved, computer-assisted",
+   "value": "r₇, an algebraic number with 0.08560573964152917555 < r₇ < 0.08560573964152917556"
+  },
+  {
+   "concept_doi": "10.5281/zenodo.24662255",
+   "container": "convex hull, three dimensions (own-hull normalization)",
+   "explorer": "small_tetrahedra",
+   "id": "tetrahedra-8",
+   "n": 8,
+   "register": [
+    "R-148"
+   ],
+   "source": {
+    "doi": "10.5281/zenodo.24703842",
+    "file": "small_tetrahedra_6_7_8_explorer.html",
+    "md5": "291f2e94323ff8558396f738e2dc2e2f"
+   },
+   "statement": "Least tetrahedron volume divided by hull volume; the maximizing point set is unique up to invertible affine maps and relabeling.",
+   "status": "proved, computer-assisted",
+   "value": "r₈, a degree-six algebraic number in (0.06065150089466, 0.06065150089467)"
+  }
+ ],
+ "register": [
+  "R-073",
+  "R-074",
+  "R-088",
+  "R-089",
+  "R-126",
+  "R-143",
+  "R-144",
+  "R-148"
+ ],
+ "rule": "Only proved and published results; every source is a published Zenodo record (DOI) whose file md5 matches the record.",
+ "sha256": "761b93976db2dbd36521b1f9609a679c8cb315f28be56df0d87d283c52d1ed51",
+ "sha256_of": "canonical JSON of payload (sorted keys, no spaces, UTF-8)",
+ "sources": [
+  {
+   "doi": "10.5281/zenodo.24426068",
+   "file": "heilbronn_tri10.pdf",
+   "md5": "94f2be89174a5f78e2a8e556d445757d"
+  },
+  {
+   "doi": "10.5281/zenodo.24563442",
+   "file": "heilbronn_tri9.pdf",
+   "md5": "6d64e2b4070f4d12d5fdd2934dcb710d"
+  },
+  {
+   "doi": "10.5281/zenodo.24697668",
+   "file": "f9_bound.pdf",
+   "md5": "0b6b1d08c0c0abe69437a0c7e1484bc7"
+  },
+  {
+   "doi": "10.5281/zenodo.24697754",
+   "file": "nine_points_disk_explorer.html",
+   "md5": "a9f0ddd3f7ab1052b8e331bf5d2a8550"
+  },
+  {
+   "doi": "10.5281/zenodo.24703842",
+   "file": "small_tetrahedra_6_7_8_explorer.html",
+   "md5": "291f2e94323ff8558396f738e2dc2e2f"
+  },
+  {
+   "doi": "10.5281/zenodo.24703908",
+   "file": "heilbronn_tri8.pdf",
+   "md5": "a41d4955c8bc55e91bfb8e3648a37e97"
+  }
+ ]
+}
