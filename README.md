@@ -31,7 +31,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
 
 1. **A computer-assisted proof that the known nine-point Heilbronn configuration in the unit square is optimal.**
    (`papers/heilbronn_n9.pdf`; code `code/exp110/`, run logs `certificates/exp110/`.)
-   Zenodo: https://doi.org/10.5281/zenodo.24440646 (paper, v1.1, which credits Orden; v1.0:
+   Zenodo: https://doi.org/10.5281/zenodo.24703811 (paper, version 2; v1.1, which credits Orden:
+   https://doi.org/10.5281/zenodo.24440646; v1.0:
    https://doi.org/10.5281/zenodo.24234317)
    Result: H(9) = (9√65 − 55)/320, attained only by the known configuration up to the symmetries of the square.
    An exact computer-assisted proof by Orden (https://doi.org/10.5281/zenodo.24094373, 10 November 2026) predates
