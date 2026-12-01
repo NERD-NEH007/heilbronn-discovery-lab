@@ -138,10 +138,13 @@ The PDFs in `papers/` are the versions first released here. The current version 
     Zenodo: https://doi.org/10.5281/zenodo.24698148 (companion to paper 17). Optimum 1/12 for five columns and 1/18 for
     six (the equal-weight Bloch octahedron, uniquely); for seven columns a weighted pentagonal bipyramid attains
     about 0.0339304 and the optimum is below 0.0360084.
+19. **Small Heilbronn values across containers: bounds, configurations and equality.**
+    Zenodo: https://doi.org/10.5281/zenodo.24704001. A comparison of small exact values in the triangle, square, disk
+    and convex containers, each labeled proved, conjectured or open, with seven worked examples.
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
-and their selection), https://doi.org/10.5281/zenodo.24619616 (small Heilbronn values across containers),
+and their selection), https://doi.org/10.5281/zenodo.24619616 (small Heilbronn values across containers, now paper 19),
 https://doi.org/10.5281/zenodo.24641267 (the 13/200 bound, before its release).
 
 In the tables below, P1 and P2 are papers 6 and 7 of this list (the structure paper and the critical-triangles note)
