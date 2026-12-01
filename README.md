@@ -13,7 +13,7 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | problem | value | status | conditional on | paper | data |
 |---|---|---|---|---|---|
 | square, n = 9 | (9√65 − 55)/320 = 0.0548759991… | proved (computer-assisted), unique up to the symmetries of the square; an independent second proof (first exact proof: Orden, 10 November 2026) | — | [10.5281/zenodo.24703811](https://doi.org/10.5281/zenodo.24703811) (v2) | this repository, release v1.0-n9 |
-| triangle, n = 8 | 2θ = 0.0677892132…, θ the real root of the Chen–Zeng–Zhou septic | proved (computer-assisted), unique up to affine maps; the certificate trace (value) was independently replayed (Sudermann-Merx, 19 November 2026), and the equality case rests on the branch and bound | — | [10.5281/zenodo.24520863](https://doi.org/10.5281/zenodo.24520863) (v3, erratum) | [10.5281/zenodo.24337873](https://doi.org/10.5281/zenodo.24337873) |
+| triangle, n = 8 | 2θ = 0.0677892132…, θ the real root of the Chen–Zeng–Zhou septic | proved (computer-assisted), unique up to affine maps; the certificate trace (value) was independently replayed (Sudermann-Merx, 19 November 2026), and the equality case rests on the branch and bound | — | [10.5281/zenodo.24703908](https://doi.org/10.5281/zenodo.24703908) (v4) | [10.5281/zenodo.24337873](https://doi.org/10.5281/zenodo.24337873) |
 | triangle, n = 9 | 43/784 | proved (computer-assisted), unique up to affine maps; trace independently replayed (Sudermann-Merx, 19 November 2026) | — | [10.5281/zenodo.24563442](https://doi.org/10.5281/zenodo.24563442) (v3, erratum) | [10.5281/zenodo.24331022](https://doi.org/10.5281/zenodo.24331022) |
 | triangle, n = 10 | δ₁₀ = 0.0433767406780570017601… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, June 2007); independent replays welcome | — | [10.5281/zenodo.24426068](https://doi.org/10.5281/zenodo.24426068) | [10.5281/zenodo.24426026](https://doi.org/10.5281/zenodo.24426026) |
 | disk, n = 8 | ½ sin(π/7) ≈ 0.216942 (unit radius) | proved (computer-assisted), equality only for the regular heptagon plus its center | T. Stead's Lean-verified F₈ < 80001/10⁶ (rebuilt and axiom-audited) | [10.5281/zenodo.24616992](https://doi.org/10.5281/zenodo.24616992) (v2) | [10.5281/zenodo.24618238](https://doi.org/10.5281/zenodo.24618238) (v2) |
@@ -42,7 +42,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
 2. **A computer-assisted proof of optimality for Heilbronn's problem with eight points in a triangle.**
    (`papers/heilbronn_tri8.pdf`; code `code/exp113/`, run logs `certificates/exp113/`;
    trace checker `code/trace-tri8/`; release v1.4-tri8.)
-   Zenodo: https://doi.org/10.5281/zenodo.24520863 (paper, v3 erratum; v2: https://doi.org/10.5281/zenodo.24338251)
+   Zenodo: https://doi.org/10.5281/zenodo.24703908 (paper, version 4: value and maximizers proved, computer-assisted;
+   v3 erratum: https://doi.org/10.5281/zenodo.24520863; v2: https://doi.org/10.5281/zenodo.24338251)
    Certificate trace and checker: https://doi.org/10.5281/zenodo.24337873 (dataset)
    Result: in the triangle {x, y ≥ 0, x + y ≤ 1}, 8 points have a triangle of area at most θ, the unique real
    root of the septic conjectured by Chen, Zeng and Zhou (normalized value 2θ ≈ 0.0677892). The value is attained
