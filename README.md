@@ -126,6 +126,14 @@ The PDFs in `papers/` are the versions first released here. The current version 
     (version 3; version 1: https://doi.org/10.5281/zenodo.24629215)
 16. **The sharp area envelope for inward vertices of disk polygons.** Zenodo: https://doi.org/10.5281/zenodo.24697814
     (version 3; version 1: https://doi.org/10.5281/zenodo.24639388)
+17. **Optimal worst-minor designs for six, seven, and eight real Parseval measurements.**
+    Zenodo: https://doi.org/10.5281/zenodo.24698146 (with the seven- and eight-column proof archives). Exact optimal
+    worst 3×3 minors of real 3×n Parseval matrices for n = 6, 7, 8 (n = 8 takes Finschi's published catalog of
+    rank-three oriented matroids as an input).
+18. **Worst-pair determinants of complex Parseval frames with five, six, and seven columns.**
+    Zenodo: https://doi.org/10.5281/zenodo.24698148 (companion to paper 17). Optimum 1/12 for five columns and 1/18 for
+    six (the equal-weight Bloch octahedron, uniquely); for seven columns a weighted pentagonal bipyramid attains
+    about 0.0339304 and the optimum is below 0.0360084.
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
