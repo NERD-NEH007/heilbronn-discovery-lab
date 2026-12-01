@@ -113,7 +113,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
     ≈ 0.17376375250860272, attained by one configuration up to rotation and reflection (first found by D. Cantrell,
     2006). Every hull size but eight closes by hand; hull eight closes by an exact finite cover built from
     pair-marginal certificates, accepted by a production checker and matched by an independent one.
-11. **Anchored Heilbronn numbers in a triangle.** Zenodo: https://doi.org/10.5281/zenodo.24619302 (paper);
+11. **Anchored Heilbronn numbers in a triangle.** Zenodo: https://doi.org/10.5281/zenodo.24703778 (paper, version 2;
+    version 1: https://doi.org/10.5281/zenodo.24619302);
     case checks, verification programs and receipts: https://doi.org/10.5281/zenodo.24619508 (dataset).
 12. **A 13/200 upper bound for the nine-point Heilbronn problem in convex regions.**
     Zenodo: https://doi.org/10.5281/zenodo.24697668 (paper, version 3, with its exact replay archive and checker;
