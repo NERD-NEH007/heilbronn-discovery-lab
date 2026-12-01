@@ -8,6 +8,8 @@ disk is approximately 0.17376375250860272, attained by a single configuration up
 computer-assisted; paper 10). Convex regions, n = 9: the smallest triangle is strictly below 13/200 of the points' own
 hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n = 8, ½ sin(π/7) (paper 5).
 
+**Interactive explorers** (proved and published results only, data checked against pinned fingerprints): https://nerd-neh007.github.io/heilbronn-discovery-lab/
+
 ## Results
 
 | problem | value | status | conditional on | paper | data |
