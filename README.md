@@ -96,7 +96,7 @@ The PDFs in `papers/` are the versions first released here. The current version 
    2026); most have since been improved there. The crossover at n = 43 and the empty-center statement for n ≤ 42
    were measured on those 12–13 November records and have not been re-measured on the current ones.
 7. Critical triangles in best-known Heilbronn configurations: rattlers, walls and flat directions.
-   Zenodo: https://doi.org/10.5281/zenodo.24500509 (version 2). (`papers/critical_triangles_note.pdf`)
+   Zenodo: https://doi.org/10.5281/zenodo.24703659 (version 3; version 2: https://doi.org/10.5281/zenodo.24500509). (`papers/critical_triangles_note.pdf`)
 8. Heilbronn optima as area-constraint stress frameworks: text to follow. SHA-256 fingerprints of the manuscript are
    deposited on Zenodo: v1 https://doi.org/10.5281/zenodo.24485369, v2 https://doi.org/10.5281/zenodo.24497922.
 9. The second variation of the smallest ear of a polygon.
