@@ -91,7 +91,8 @@ The PDFs in `papers/` are the versions first released here. The current version 
    equality only for the regular heptagon plus its center. Proved, using T. Stead's Lean-verified F₈ < 80001/10⁶
    (rebuilt and axiom-audited by the author). The data are on Zenodo, not in this repository.
 6. The structure of best-known Heilbronn configurations in the unit square: certificates, geometric families and a
-   crossover at n = 43. (`papers/heilbronn_structure.pdf`) Zenodo: https://doi.org/10.5281/zenodo.24235666
+   crossover at n = 43. (`papers/heilbronn_structure.pdf`) Zenodo: https://doi.org/10.5281/zenodo.24703702
+   (version 2; version 1: https://doi.org/10.5281/zenodo.24235666)
    The configurations for 37 ≤ n ≤ 100 were the first entries at these sizes on the record site (12–13 November
    2026); most have since been improved there. The crossover at n = 43 and the empty-center statement for n ≤ 42
    were measured on those 12–13 November records and have not been re-measured on the current ones.
