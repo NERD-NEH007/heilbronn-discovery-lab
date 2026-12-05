@@ -3,7 +3,9 @@
 Papers, data and verification code on the Heilbronn triangle problem in the unit square, the triangle and the disk
 (place n points in the region to maximize the minimum triangle area t). Author of all papers: Ethan Hendren.
 
-**News (2026-11-28/29):** disk, n = 9. The largest possible minimum triangle area of nine points in the unit
+**News (2026-12-05):** disk, n = 10. Among all sets of ten points in the closed unit disk, the smallest triangle has area at most 2 sin²(π/9) sin(2π/9) ≈ 0.150384, with equality exactly for the regular inscribed nonagon with the tenth point in a small central region (Cantrell's configuration, 2006–2007); proved, computer-assisted (paper 20).
+
+**Earlier (2026-11-28/29):** disk, n = 9. The largest possible minimum triangle area of nine points in the unit
 disk is approximately 0.17376375250860272, attained by a single configuration up to rotation and reflection (proved,
 computer-assisted; paper 10). Convex regions, n = 9: the smallest triangle is strictly below 13/200 of the points' own
 hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n = 8, ½ sin(π/7) (paper 5).
@@ -20,6 +22,7 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | triangle, n = 10 | δ₁₀ = 0.0433767406780570017601… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, June 2007); independent replays welcome | — | [10.5281/zenodo.24705730](https://doi.org/10.5281/zenodo.24705730) (v1.1) | [10.5281/zenodo.24426026](https://doi.org/10.5281/zenodo.24426026) |
 | disk, n = 8 | ½ sin(π/7) ≈ 0.216942 (unit radius) | proved (computer-assisted), equality only for the regular heptagon plus its center | T. Stead's Lean-verified F₈ < 80001/10⁶ (rebuilt and axiom-audited) | [10.5281/zenodo.24616992](https://doi.org/10.5281/zenodo.24616992) (v2) | [10.5281/zenodo.24618238](https://doi.org/10.5281/zenodo.24618238) (v2) |
 | disk, n = 9 | ≈ 0.17376375250860272 (unit radius) | proved (computer-assisted), unique up to rotation and reflection; the production receipt is matched obligation by obligation by an independent checker, and the released package replays it | T. Stead's Lean-verified F₈ (rebuilt and axiom-audited); the anchored constants of paper 11 | [10.5281/zenodo.24697754](https://doi.org/10.5281/zenodo.24697754) (v3) | [10.5281/zenodo.24628173](https://doi.org/10.5281/zenodo.24628173) |
+| disk, n = 10 | 2 sin²(π/9) sin(2π/9) ≈ 0.1503837 (unit radius) | proved (computer-assisted), equality exactly for the regular inscribed nonagon with the tenth point in a small central region (Cantrell's configuration); hulls 6–8 by three exact sign-pattern certificates, each matched by an independent enumeration | — | [10.5281/zenodo.24865651](https://doi.org/10.5281/zenodo.24865651) | in the paper record |
 | any convex region, n = 9 | smallest triangle < 13/200 of the points' own hull area | proved (computer-assisted); upper bound, the exact value is open | T. Stead's Lean-verified F₈; the anchored constants of paper 11 | [10.5281/zenodo.24705793](https://doi.org/10.5281/zenodo.24705793) (v3.1) | in the paper record |
 | three dimensions, n = 6 | smallest tetrahedron / own hull volume = 2/√3 − 1 | proved, unique up to affine maps (octahedral hull); n = 7 and 8 determined in the same paper (computer-assisted) | — | [10.5281/zenodo.24703842](https://doi.org/10.5281/zenodo.24703842) (v3) | in the paper record |
 
@@ -145,6 +148,13 @@ The PDFs in `papers/` are the versions first released here. The current version 
 19. **Small Heilbronn values across containers: bounds, configurations and equality.**
     Zenodo: https://doi.org/10.5281/zenodo.24704001. A comparison of small exact values in the triangle, square, disk
     and convex containers, each labeled proved, conjectured or open, with seven worked examples.
+
+20. **Ten points in a disk: a proof of optimality for Heilbronn's problem.** (`papers/ten_points_in_a_disk.pdf`)
+    Zenodo: https://doi.org/10.5281/zenodo.24865651 (paper, proof package with a one-command replay, and the replay receipt).
+    Result: for ten points in the closed unit disk the smallest triangle has area at most 2 sin²(π/9) sin(2π/9), with equality
+    exactly for the regular inscribed nonagon with the tenth point in a small central region (configuration first found by
+    D. Cantrell, 2006–2007). Hulls 3–5, 9 and 10 close by hand; hulls 6–8 reduce to own-hull bounds, settled by exact
+    certificates.
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
