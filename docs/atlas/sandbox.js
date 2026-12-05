@@ -30,8 +30,10 @@
     }
     return randomPoints(e);
   }
+  // Anchored problems (corners in the set): points 0, 1, 2 are the corners of the triangle and never move (v2.2 fix).
+  const pinned = (e, i) => !!e.corners_in_set && i < 3;
   function randomPoints(e) {
-    const P = [];
+    const P = e.corners_in_set ? FRAME.map(p => p.slice()) : [];
     while (P.length < e.n) { const p = [Math.random() * 1.8 - 0.9, Math.random() * 1.8 - 0.9]; if (inside(e, p)) P.push(p); }
     return P;
   }
@@ -42,6 +44,7 @@
     const s = ATLAS.state().p; if (!s) return null;
     const P = s.split(";").map(t => t.split(",").map(Number));
     if (P.length !== e.n || P.some(p => p.length !== 2 || !p.every(Number.isFinite) || !inside(e, p))) return null;
+    if (e.corners_in_set && [0, 1, 2].some(i => Math.abs(P[i][0] - FRAME[i][0]) > 1e-4 || Math.abs(P[i][1] - FRAME[i][1]) > 1e-4)) return null;
     return P;
   }
 
@@ -60,13 +63,15 @@
     el("polygon", { points: H.map(i => P[i].join(",")).join(" "), class: "hull" }, g);
     if (val.tri) el("polygon", { points: val.tri.map(i => P[i].join(",")).join(" "), class: "tie", style: "stroke-width:.008" }, g);
     P.forEach((p, i) => {
+      if (pinned(e, i)) { el("circle", { cx: p[0], cy: p[1], r: 0.03, class: "pt" }, g); return; }   // fixed corner
       const c = el("circle", { cx: p[0], cy: p[1], r: 0.03, class: "handle", tabindex: 0, role: "slider",
         "aria-label": "Point " + (i + 1) + " of " + P.length + ": drag or use arrow keys" }, g);
       c.addEventListener("pointerdown", ev => drag(ev, i));
       c.addEventListener("keydown", ev => key2(ev, i));
       c.addEventListener("focus", () => { SB.sel = i; });
     });
-    ATLAS.legend([["tie", "Your smallest triangle"], ["hdl", "Point (drag)"], ["hullline", "Convex hull"]]);
+    ATLAS.legend([["tie", "Your smallest triangle"], ["hdl", "Point (drag)"]].concat(e.corners_in_set ? [["pt", "Corner (fixed)"]] : [])
+      .concat([["hullline", "Convex hull"]]));
     ATLAS.$("#live").textContent = "Sandbox (floating point): your value " + val.v.toFixed(10) + ", hull " + H.length + " vertices";
     panel(e, val, H.length);
   }
@@ -75,7 +80,7 @@
     const q = pt.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, -q.y];
   }
   function drag(ev, i) {
-    ev.preventDefault(); const svg = ATLAS.$("#stage"), e = ATLAS.current(); svg.setPointerCapture(ev.pointerId);
+    ev.preventDefault(); const svg = ATLAS.$("#stage"), e = ATLAS.current(); if (pinned(e, i)) return; svg.setPointerCapture(ev.pointerId);
     const mv = e2 => { const p = toUser(e2); if (inside(e, p)) { SB.P[i] = p; SB.atOpt = false; render(); } };
     const up = () => { svg.removeEventListener("pointermove", mv); svg.removeEventListener("pointerup", up); };
     svg.addEventListener("pointermove", mv); svg.addEventListener("pointerup", up);
@@ -83,7 +88,7 @@
   function key2(ev, i) {
     const d = ev.shiftKey ? 0.003 : 0.02, e = ATLAS.current();
     const m = { ArrowLeft: [-d, 0], ArrowRight: [d, 0], ArrowUp: [0, d], ArrowDown: [0, -d] }[ev.key];
-    if (!m) return; ev.preventDefault();
+    if (!m || pinned(e, i)) return; ev.preventDefault();
     const p = [SB.P[i][0] + m[0], SB.P[i][1] + m[1]]; if (inside(e, p)) { SB.P[i] = p; SB.atOpt = false; }
     render(); const h = document.querySelectorAll("#stage .handle")[i]; if (h) h.focus();
   }
@@ -97,6 +102,10 @@
   function loadBest(id) { try { return JSON.parse(localStorage.getItem("atlas-best-" + id)) || null; } catch (x) { return null; } }
   function saveBest(id, b) { try { localStorage.setItem("atlas-best-" + id, JSON.stringify(b)); } catch (x) { /* private mode */ } }
   function steps(e) {                            // [{label, text, where, doi, h:[...]}]
+    if (e.why && e.why.length && e.why[0].step != null) {     // v2.2: steps of the proof in order (anchored V9)
+      return e.why.slice().sort((a, b) => a.step - b.step).map(w => ({ label: w.label, where: w.where, doi: w.doi,
+        text: (w.text || "").replace(/<[^>]*>/g, "") }));
+    }
     if (e.why && e.why.length) {
       const W = e.why.slice().sort((a, b) => a.h - b.h), out = [];
       for (const w of W) {
@@ -179,8 +188,11 @@
     if (SB.running) return; SB.running = true; SB.atOpt = false;
     const e = ATLAS.current(); let best = value(e, SB.P).v, step = 0.05, it = 0;
     function burst() {
+      // v2.2: stop when the reader has left this Sandbox (another problem, tab or the landing page)
+      if (ATLAS.current() !== e || SB.key !== e.id || !/(^|[#&])t=sandbox(&|$)/.test(location.hash)) { SB.running = false; return; }
       for (let k = 0; k < 400; k++) {
         const i = Math.floor(Math.random() * SB.P.length), old = SB.P[i];
+        if (pinned(e, i)) continue;
         const p = [old[0] + (Math.random() * 2 - 1) * step, old[1] + (Math.random() * 2 - 1) * step];
         if (!inside(e, p)) continue;
         SB.P[i] = p; const v = value(e, SB.P).v;

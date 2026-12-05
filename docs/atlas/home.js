@@ -78,8 +78,13 @@
       p.appendChild(pdf); p.appendChild(document.createTextNode("."));
       return;
     }
-    const p = add(box, "p", "small", "The proof splits into " + e.proof_map.length + " cases, every one closed in ");
-    p.appendChild(pdf); p.appendChild(document.createTextNode(". Choose a tile to read what the paper says."));
+    const passes = e.id === "anchored-9";          // v2.2: V9's table lists passes of one computation, not separate cases
+    const p = add(box, "p", "small", passes
+      ? "The computation runs in " + e.proof_map.length + " parts, as tabulated in "
+      : "The proof splits into " + e.proof_map.length + " cases, every one closed in ");
+    p.appendChild(pdf); p.appendChild(document.createTextNode(passes
+      ? "; every root is closed exactly once. Choose a tile to read what the paper says."
+      : ". Choose a tile to read what the paper says."));
     const leg = add(box, "div", "maplegend small");
     for (const k of ["computer", "pen", "cited", "optimum"]) if (e.proof_map.some(t => t.kind === k)) {
       const s = add(leg, "span", "mk " + k); s.setAttribute("aria-hidden", "true"); leg.appendChild(document.createTextNode(KIND[k] + "  "));
