@@ -179,6 +179,7 @@
     if (e.id === "hull-10" && lit) add("p", "small", "Here q = 51993071/10⁹, a rational number just below ρ.");
     if (e.id === "hull-9" && lit) add("p", "small", "Here q = 256259/(4·10⁶) = 0.06406475, and α′ is the ratio of the "
       + "certificate's exact witness, just below α (Section 2 of the paper).");
+    if (e.id === "hull-11" && lit) add("p", "small", "Here q = 4255319/10⁸, a rational number just below 2/47.");
     if (frac >= 0.999999 && !e.sandbox_only) add("p", "note win", "You matched the proved optimum to six digits. That is the ceiling: the paper "
       + "proves no placement does better.");
   }
