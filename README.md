@@ -21,6 +21,7 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | triangle, n = 9 | 43/784 | proved (computer-assisted), unique up to affine maps; trace independently replayed (Sudermann-Merx, 19 November 2026) | — | [10.5281/zenodo.24563442](https://doi.org/10.5281/zenodo.24563442) (v3, erratum) | [10.5281/zenodo.24331022](https://doi.org/10.5281/zenodo.24331022) |
 | triangle, n = 10 | δ₁₀ = 0.0433767406780570017601… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, June 2007); independent replays welcome | — | [10.5281/zenodo.24705730](https://doi.org/10.5281/zenodo.24705730) (v1.1) | [10.5281/zenodo.24426026](https://doi.org/10.5281/zenodo.24426026) |
 | triangle with three points at its corners, m = 9 points | V_9 = 0.0478525514… of the triangle's area | proved (computer-assisted), attained by a configuration with threefold rotational symmetry and fifteen smallest triangles; V_4 to V_8 are in the same paper | — | [10.5281/zenodo.24868196](https://doi.org/10.5281/zenodo.24868196) | verification package and replay receipt: [10.5281/zenodo.24875190](https://doi.org/10.5281/zenodo.24875190) |
+| triangle with three points at its corners, m = 10 to 13 points | V_10 = 0.0371124…, V_11 = 0.0307652…, V_12 = 0.0270559…, V_13 = 0.0232494… of the triangle's area; also V_14 < 0.02324944889324 | proved (computer-assisted), each attained by a single configuration up to the symmetries of the triangle | — | [10.5281/zenodo.25291230](https://doi.org/10.5281/zenodo.25291230) | [10.5281/zenodo.25291942](https://doi.org/10.5281/zenodo.25291942) |
 | disk, n = 8 | ½ sin(π/7) ≈ 0.216942 (unit radius) | proved (computer-assisted), equality only for the regular heptagon plus its center | T. Stead's Lean-verified F₈ < 80001/10⁶ (rebuilt and axiom-audited) | [10.5281/zenodo.24616992](https://doi.org/10.5281/zenodo.24616992) (v2) | [10.5281/zenodo.24618238](https://doi.org/10.5281/zenodo.24618238) (v2) |
 | disk, n = 9 | ≈ 0.17376375250860272 (unit radius) | proved (computer-assisted), unique up to rotation and reflection; the production receipt is matched obligation by obligation by an independent checker, and the released package replays it | T. Stead's Lean-verified F₈ (rebuilt and axiom-audited); the anchored constants of paper 11 | [10.5281/zenodo.24697754](https://doi.org/10.5281/zenodo.24697754) (v3) | [10.5281/zenodo.24628173](https://doi.org/10.5281/zenodo.24628173) |
 | disk, n = 10 | 2 sin²(π/9) sin(2π/9) ≈ 0.1503837 (unit radius) | proved (computer-assisted), equality exactly for the regular inscribed nonagon with the tenth point in a small central region (Cantrell's configuration); hulls 6–8 by three exact sign-pattern certificates, each matched by an independent enumeration | — | [10.5281/zenodo.24865651](https://doi.org/10.5281/zenodo.24865651) | in the paper record |
@@ -28,7 +29,13 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | any convex region, n = 9 | smallest triangle / own hull area = α = 0.0640647523…, a root of an explicit irreducible polynomial of degree 14 | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007); value and polynomial were known as records, the proof of optimality is new | — | [10.5281/zenodo.24868606](https://doi.org/10.5281/zenodo.24868606) | proof package and replay receipt: [10.5281/zenodo.24868546](https://doi.org/10.5281/zenodo.24868546) |
 | any convex region, n = 10 | smallest triangle / own hull area = ρ = 0.0519930715…, root of 9088ρ⁴ − 4928ρ³ + 708ρ² − 44ρ + 1 | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007); value and polynomial were known as records, the proof of optimality is new | — | [10.5281/zenodo.24867190](https://doi.org/10.5281/zenodo.24867190) | in the paper record |
 | any convex region, n = 11 | smallest triangle / own hull area = 2/47 = 0.0425531914… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007: octagon with three interior points, 28 smallest triangles); the configuration was known as a record, the proof of optimality is new | — | [10.5281/zenodo.24883591](https://doi.org/10.5281/zenodo.24883591) | proof package and replay receipt: [10.5281/zenodo.24883557](https://doi.org/10.5281/zenodo.24883557) |
+| any convex region, n = 13 | smallest triangle / own hull area = 0.0309372079216208…, specified exactly by an isolated solution of a polynomial system | proved (computer-assisted), unique up to affine maps and relabeling (ten hull vertices, three interior points, nineteen smallest triangles) | — | [10.5281/zenodo.25130969](https://doi.org/10.5281/zenodo.25130969) | — |
 | three dimensions, n = 6 | smallest tetrahedron / own hull volume = 2/√3 − 1 | proved, unique up to affine maps (octahedral hull); n = 7 and 8 determined in the same paper (computer-assisted) | — | [10.5281/zenodo.24703842](https://doi.org/10.5281/zenodo.24703842) (v3) | in the paper record |
+| tetrahedron, n = 6, 7, 8 | smallest tetrahedron / volume of the tetrahedron = 14/135, 7/108 and 37/864 | proved; the optima for six and seven points are unique up to relabeling and the symmetries of the tetrahedron | — | [10.5281/zenodo.25367992](https://doi.org/10.5281/zenodo.25367992) | [10.5281/zenodo.25314366](https://doi.org/10.5281/zenodo.25314366); n = 8: [10.5281/zenodo.25367996](https://doi.org/10.5281/zenodo.25367996) |
+| three dimensions, n = 9 | smallest tetrahedron / own hull volume = u ≈ 0.03717443712137322873, an algebraic number | determined in the paper; attained by a unique nine-vertex configuration with sixteen tied tetrahedra | — | [10.5281/zenodo.25367992](https://doi.org/10.5281/zenodo.25367992) | [10.5281/zenodo.25314366](https://doi.org/10.5281/zenodo.25314366) |
+| dimension d, n = d + 3 points, n odd, n ≥ 5 | smallest d-simplex / hull volume = 4 sin²(π/n)/n | proved; attained only by the configuration whose Gale diagram is a regular n-gon, up to affine maps | — | [10.5281/zenodo.25382173](https://doi.org/10.5281/zenodo.25382173) | [10.5281/zenodo.25382162](https://doi.org/10.5281/zenodo.25382162) |
+| complex Parseval frames, two rows, n = 7 columns | largest least squared 2×2 minor = 1/(25+2√5) | proved (computer-assisted), attained only by a weighted pentagonal bipyramid; the paper also determines n ≤ 6, n = 9 and n = 12 | — | [10.5281/zenodo.25292603](https://doi.org/10.5281/zenodo.25292603) | — |
+| complex Parseval frames, seven vectors in dimension three | largest least squared 3×3 minor = 1/49 | proved (computer-assisted); equality only for the Fourier frame with frequencies 1, 2 and 4 modulo seven, up to a left unitary, column phases and permutations | — | [10.5281/zenodo.25125525](https://doi.org/10.5281/zenodo.25125525) | — |
 
 Values in the triangle are the minimum area divided by the area of the triangle. Priority digests (hash commitments
 deposited before the full releases): triangle n = 10, [10.5281/zenodo.24447262](https://doi.org/10.5281/zenodo.24447262);
@@ -129,6 +136,7 @@ The PDFs in `papers/` are the versions first released here. The current version 
 11. **Anchored Heilbronn numbers in a triangle.** Zenodo: https://doi.org/10.5281/zenodo.24868196 (paper, version 3, adds the nine-point case V_9;
     version 2: https://doi.org/10.5281/zenodo.24703778; version 1: https://doi.org/10.5281/zenodo.24619302);
     case checks, verification programs and receipts: https://doi.org/10.5281/zenodo.24875190 (dataset, version 3 with the V_9 package and replay receipt; first version https://doi.org/10.5281/zenodo.24619508). Replayed on Windows; Linux replays are invited.
+    Version 4 (adds ten to thirteen points and a bound for fourteen): https://doi.org/10.5281/zenodo.25291230; case checks, verification programs and receipts, version 4: https://doi.org/10.5281/zenodo.25291942
 12. **A 13/200 upper bound for the nine-point Heilbronn problem in convex regions.**
     Zenodo: https://doi.org/10.5281/zenodo.24705793 (paper, version 3.1, with its exact replay archive, checker and the
     13/200 sandbox explorer; version 3: https://doi.org/10.5281/zenodo.24697668;
@@ -177,6 +185,29 @@ The PDFs in `papers/` are the versions first released here. The current version 
 25. **The smallest triangles at a Heilbronn optimum: a stress bound and a rank conjecture.** (`papers/smallest_triangles_rank_conjecture.pdf`)
     Zenodo, version 1.1 (current, the PDF here): https://doi.org/10.5281/zenodo.24948594 (paper); verification package with a one-command replay and the replay receipt: https://doi.org/10.5281/zenodo.24948523. Version 1.0: https://doi.org/10.5281/zenodo.24903709 (paper), https://doi.org/10.5281/zenodo.24903645 (package). Version 1.1 cites paper 8 by its published record, moves the case counts of Theorem 6.7 into a table, adds a paragraph on classification, and corrects open problem 4.
     Result: a lower bound for the self-stresses of a tie pattern combining closed surfaces, symmetry and counting (Theorem 3.2); Conjecture 4.1 (generic rank of the tied triangles at a global maximizer), proved in convex position, for at most five points, and at every determined global maximizer; the crossed-link and dressed-system mechanisms excluded at global maximizers with at most eight points; a check at the 248 best known records of a public table. Replayed on Windows and, with the unmodified one-command replay, on Linux (Ubuntu, GitHub Actions, 7 December 2026; versions 1.0 and 1.1).
+
+26. **Optimal two-row complex Parseval frames and a weighted Tammes problem.**
+    Zenodo: https://doi.org/10.5281/zenodo.25292603 (version 2.0; version 1.0: https://doi.org/10.5281/zenodo.25075731).
+27. **Erasure-robust Parseval frames with seven vectors — The sharp determinant bound in complex dimension three.**
+    Zenodo: https://doi.org/10.5281/zenodo.25125525
+28. **Thirteen points and their convex hull: A sharp bound and affine uniqueness for Heilbronn's triangle problem.**
+    Zenodo: https://doi.org/10.5281/zenodo.25130969
+29. **Small tetrahedra in a tetrahedron, nine points in space, and seven points in four dimensions.**
+    Zenodo: https://doi.org/10.5281/zenodo.25367992 (version 2.0; version 1.0: https://doi.org/10.5281/zenodo.25314368); verification data: https://doi.org/10.5281/zenodo.25314366; eight points in a tetrahedron, verification data for δ₈ = 37/864: https://doi.org/10.5281/zenodo.25367996
+30. **The least minor of optimal Parseval frames and the Heilbronn exponent.**
+    Zenodo: https://doi.org/10.5281/zenodo.25367677
+31. **Heilbronn's problem for few points in high dimension: exact values in codimension three and the triangle problem in codimension four.**
+    Zenodo: https://doi.org/10.5281/zenodo.25382173; verification data: https://doi.org/10.5281/zenodo.25382162
+32. **Eight complex Parseval columns and the square antiprism.**
+    Zenodo: https://doi.org/10.5281/zenodo.25130776
+33. **Symmetry orbits of optimal complex two-row Parseval frames.**
+    Zenodo: https://doi.org/10.5281/zenodo.25132011
+34. **Signed logarithmic certificates and optimal worst-minor designs for nine through twelve real Parseval measurements.**
+    Zenodo: https://doi.org/10.5281/zenodo.25139023
+
+Paper 25 is now at version 1.2: https://doi.org/10.5281/zenodo.24961371 (paper), https://doi.org/10.5281/zenodo.24961344 (verification package).
+
+Machine-checked libraries (Lean 4 with Mathlib): HeilbronnLean v1.2.0, https://doi.org/10.5281/zenodo.25315068; FramesLean v1.6.0, https://doi.org/10.5281/zenodo.25314307.
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
