@@ -1,16 +1,64 @@
 # Heilbronn discovery lab
 
-Papers, data and verification code on the Heilbronn triangle problem in the unit square, the triangle and the disk
-(place n points in the region to maximize the minimum triangle area t). Author of all papers: Ethan Hendren.
+Papers, data and verification code on Heilbronn's triangle problem and its relatives: place n points in a region so
+that the smallest triangle they span is as large as possible. The question is studied here in the square, the
+triangle, the disk, arbitrary convex regions and higher dimensions, and for Parseval frames, where the triangle areas
+become the minors of a matrix with orthonormal rows. Author of all papers: Ethan Hendren.
 
-**News (2026-12-07):** Version 1.1 of paper 25 (the smallest triangles at a Heilbronn optimum): it cites paper 8 by its published record, explains why the computer-assisted cover of its selection theorem closes and gathers the case counts in a table, adds a paragraph on why classifying rank drops is harder than selecting them, and corrects open problem 4 (in the plane, counts do not decide area rigidity; explicit examples are in paper 8). No result depends on the correction. Also on 2026-12-06: The smallest triangles at a Heilbronn optimum. At a maximizer the tied smallest triangles satisfy linear relations (self-stresses); the paper combines the three known forcing mechanisms (closed surfaces of tied triangles, symmetry, and an area analogue of Maxwell's counting rule) into one lower bound, and states a conjecture: at a global maximizer the tied triangles carry exactly the self-stresses of a generic configuration with the same ties and symmetry. The conjecture is proved in convex position, for at most five points of the tied triangles, and at every global maximizer determined so far in the triangle (n = 8, 9, 10) and in the convex-hull problem (n = 9, 10, 11); the two known rank-lowering mechanisms are excluded, with computer assistance, at global maximizers with at most eight points (paper 25). Also on 2026-12-06: the full text of paper 8, Heilbronn optima as area-constraint stress frameworks (version 3, earlier deposited as fingerprints): at a best placement the multipliers form a balanced web of forces with exact wall balance laws, and at the 248 best known records of the public table the tied triangles have the largest rank the count allows (certified at 177, numerically at the other 71), with census certificates and a one-command replay. Also on 2026-12-05: A related problem, no three in line with full square symmetry. For every odd side from 41 to 71 and for side 48, the largest set of points of the n x n grid with no three on a line and invariant under all eight symmetries of the square is determined (for example 92 points for n = 47 and 132 for n = 71), each with an explicit set and an exhaustive computer-assisted proof; proved, computer-assisted (paper 24). Also on 2026-12-05: own hull, n = 11. For eleven points in general position the smallest triangle is at most 2/47 of the points' own convex hull area; every maximizer is an affine image of Cantrell's configuration (2007: an octagon with three interior points and 28 smallest triangles); proved, computer-assisted (paper 23). Along the way, for ten points with seven hull vertices, the maximizers form a two-dimensional family in which one point can lie on no smallest triangle (as far as we found, the first such family in the convex-hull problem). Also on 2026-12-05: anchored, nine points in a triangle. Place nine points in a triangle, three of them at its corners: the smallest triangle they span is at most V_9 = 0.0478525514… of the triangle's area, attained by a configuration with threefold rotational symmetry and fifteen smallest triangles; proved, computer-assisted (paper 11, version 3). Also on 2026-12-05: own hull, n = 9. For nine points in general position the smallest triangle is at most α = 0.0640647523… of the points' own convex hull area, where α is a root of an explicit irreducible polynomial of degree 14; the maximizer is unique up to affine maps (an octagon with one interior point, Cantrell's configuration, 2007); proved, computer-assisted (paper 22). Also on 2026-12-05: own hull, n = 10. For ten points in general position the smallest triangle is at most ρ = 0.0519930715… of the points' own convex hull area, where ρ is the root of 9088ρ⁴ − 4928ρ³ + 708ρ² − 44ρ + 1 = 0; the maximizer is unique up to affine maps (an octagon with two interior points, Cantrell's configuration, 2007); proved, computer-assisted (paper 21). Also on 2026-12-05: disk, n = 10. Among all sets of ten points in the closed unit disk, the smallest triangle has area at most 2 sin²(π/9) sin(2π/9) ≈ 0.150384, with equality exactly for the regular inscribed nonagon with the tenth point in a small central region (Cantrell's configuration, 2006–2007); proved, computer-assisted (paper 20).
+Each result below is labeled proved, or proved with computer assistance. For most of the computer-assisted proofs the
+certificates and a checker that replays them in exact arithmetic are published too; the table below says where.
 
-**Earlier (2026-11-28/29):** disk, n = 9. The largest possible minimum triangle area of nine points in the unit
-disk is approximately 0.17376375250860272, attained by a single configuration up to rotation and reflection (proved,
-computer-assisted; paper 10). Convex regions, n = 9: the smallest triangle is strictly below 13/200 of the points' own
-hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n = 8, ½ sin(π/7) (paper 5).
+## Highlights
+
+- **Triangle, n = 8, 9 and 10: exact values, proved (computer-assisted).** 2θ = 0.0677892132…, 43/784 and
+  δ₁₀ = 0.0433767406…, each attained only by the known configuration, up to symmetry. Every split and closure of the
+  certificate traces is replayed by a separate exact checker (92,003,233 closures for n = 10); at n = 8 the trace
+  proves the value, and the equality case rests on a separate branch and bound. The traces for n = 8 and 9 were
+  replayed independently by N. Sudermann-Merx. Papers: [10.5281/zenodo.24703908](https://doi.org/10.5281/zenodo.24703908), [10.5281/zenodo.24563442](https://doi.org/10.5281/zenodo.24563442), [10.5281/zenodo.24705730](https://doi.org/10.5281/zenodo.24705730).
+- **Disk, n = 8, 9 and 10: exact values, proved (computer-assisted).** ½ sin(π/7), ≈ 0.17376375250860272 and
+  2 sin²(π/9) sin(2π/9), with their equality cases. The proofs for n = 8 and 9 use T. Stead's Lean-verified bound for
+  eight points in a convex region. Papers: [10.5281/zenodo.24616992](https://doi.org/10.5281/zenodo.24616992), [10.5281/zenodo.24697754](https://doi.org/10.5281/zenodo.24697754), [10.5281/zenodo.24865651](https://doi.org/10.5281/zenodo.24865651).
+- **Any convex region, n = 9, 10, 11 and 13: the smallest triangle as a share of the points' own hull, proved
+  (computer-assisted).** For eleven points the value is 2/47; each maximizer is unique up to affine maps. Papers:
+  [10.5281/zenodo.24868606](https://doi.org/10.5281/zenodo.24868606), [10.5281/zenodo.25544889](https://doi.org/10.5281/zenodo.25544889), [10.5281/zenodo.24883591](https://doi.org/10.5281/zenodo.24883591), [10.5281/zenodo.25130969](https://doi.org/10.5281/zenodo.25130969).
+- **Three points at the corners of a triangle: V_9 to V_13, proved (computer-assisted).** Paper: [10.5281/zenodo.25291230](https://doi.org/10.5281/zenodo.25291230).
+- **Higher dimensions, proved (the tetrahedra in part with computer assistance).** For n = d + 3 points in dimension d (n odd, n ≥ 5) the smallest simplex is at most
+  4 sin²(π/n)/n of the hull volume, with the equality case ([10.5281/zenodo.25382173](https://doi.org/10.5281/zenodo.25382173)); exact values for small tetrahedra in
+  space and in a tetrahedron ([10.5281/zenodo.24703842](https://doi.org/10.5281/zenodo.24703842), [10.5281/zenodo.25367992](https://doi.org/10.5281/zenodo.25367992)).
+- **Parseval frames, proved (computer-assisted).** Seven vectors in complex dimension three: the largest least squared
+  3 × 3 minor is 1/49, attained only by a Fourier frame, up to a left unitary, column phases and permutations
+  ([10.5281/zenodo.25218895](https://doi.org/10.5281/zenodo.25218895); verification package [10.5281/zenodo.25253180](https://doi.org/10.5281/zenodo.25253180)). Two-row complex frames with seven columns: 1/(25 + 2√5)
+  ([10.5281/zenodo.25292603](https://doi.org/10.5281/zenodo.25292603)).
+- **One problem behind them (proved).** The least minor of an optimal Parseval frame with r rows and Heilbronn's
+  simplex problem in dimension r − 1 have matching decay exponents: r + 2β for frames when β is the exponent for
+  simplices, for the lower and the upper exponent separately; neither exponent is computed ([10.5281/zenodo.25546537](https://doi.org/10.5281/zenodo.25546537)).
+  Heilbronn's triangle problem normalized by the points' own scatter, erasure-robust Parseval frames, Gale diagrams
+  and canonical multigrid tilings are slices or dual readings of one extremal problem on the Grassmannian
+  ([10.5281/zenodo.25512716](https://doi.org/10.5281/zenodo.25512716)). A balance law holds at its optima: at every local maximizer the orthogonal projection is a convex
+  combination of the oblique projections attached to the tied minors ([10.5281/zenodo.25551669](https://doi.org/10.5281/zenodo.25551669)).
+- **Machine-checked in Lean 4 with Mathlib.** FramesLean v1.7.0 ([10.5281/zenodo.25551615](https://doi.org/10.5281/zenodo.25551615);
+  https://github.com/NERD-NEH007/FramesLean) and HeilbronnLean v1.2.0 ([10.5281/zenodo.25315068](https://doi.org/10.5281/zenodo.25315068);
+  https://github.com/NERD-NEH007/HeilbronnLean).
+- **Square, n = 9, proved (computer-assisted).** H(9) = (9√65 − 55)/320: an independent second proof ([10.5281/zenodo.24703811](https://doi.org/10.5281/zenodo.24703811)); the first exact proof is
+  Orden's (10 November 2026).
 
 **Interactive explorers** (proved and published results only, data checked against pinned fingerprints): https://nerd-neh007.github.io/heilbronn-discovery-lab/
+
+## Recent
+
+- 2026-12-23: *A balance law for max–min minors of Parseval frames* ([10.5281/zenodo.25551669](https://doi.org/10.5281/zenodo.25551669)) and FramesLean v1.7.0
+  ([10.5281/zenodo.25551615](https://doi.org/10.5281/zenodo.25551615)).
+- 2026-12-22: *One extremal problem behind Heilbronn triangles, Parseval frames, Gale diagrams and multigrid
+  tilings* ([10.5281/zenodo.25512716](https://doi.org/10.5281/zenodo.25512716)); *Heilbronn's triangle problem in the complex plane C² and the least minor of complex
+  frames* ([10.5281/zenodo.25545046](https://doi.org/10.5281/zenodo.25545046)); *Balls resting on a table and the least minor of two-row complex Parseval frames*
+  ([10.5281/zenodo.25545733](https://doi.org/10.5281/zenodo.25545733)); *Worst-case erasures and the strip problem* ([10.5281/zenodo.25545200](https://doi.org/10.5281/zenodo.25545200)); *An explicit saddle point for the
+  likelihood function of the squared Grassmannian* ([10.5281/zenodo.25544533](https://doi.org/10.5281/zenodo.25544533)); *The least squared-area share of six, seven and
+  eight planar points* ([10.5281/zenodo.25512390](https://doi.org/10.5281/zenodo.25512390)); version 1.1 of the ten-point convex-hull paper ([10.5281/zenodo.25544889](https://doi.org/10.5281/zenodo.25544889)); version 1.2
+  of the exponent paper ([10.5281/zenodo.25546537](https://doi.org/10.5281/zenodo.25546537)).
+- 2026-12-21: *Collision moments of Parseval frames* ([10.5281/zenodo.25505180](https://doi.org/10.5281/zenodo.25505180)); *Affine templates for Heilbronn's triangle
+  problem* ([10.5281/zenodo.25506241](https://doi.org/10.5281/zenodo.25506241)); *Finite transfers between simplex volumes and Grassmannian minors* ([10.5281/zenodo.25506184](https://doi.org/10.5281/zenodo.25506184));
+  *Frames and small triangles: a Parseval bound for the Heilbronn problem*, version 1.1 ([10.5281/zenodo.25506754](https://doi.org/10.5281/zenodo.25506754)).
+- Earlier results are in the table and the list of papers below.
 
 ## Results
 
@@ -27,7 +75,7 @@ hull area (proved, computer-assisted; paper 12). Earlier (2026-11-26): disk, n =
 | disk, n = 10 | 2 sin²(π/9) sin(2π/9) ≈ 0.1503837 (unit radius) | proved (computer-assisted), equality exactly for the regular inscribed nonagon with the tenth point in a small central region (Cantrell's configuration); hulls 6–8 by three exact sign-pattern certificates, each matched by an independent enumeration | — | [10.5281/zenodo.24865651](https://doi.org/10.5281/zenodo.24865651) | in the paper record |
 | any convex region, n = 9 | smallest triangle < 13/200 of the points' own hull area | proved (computer-assisted); upper bound, superseded by the exact value in the next row (paper 22) | T. Stead's Lean-verified F₈; the anchored constants of paper 11 | [10.5281/zenodo.24705793](https://doi.org/10.5281/zenodo.24705793) (v3.1) | in the paper record |
 | any convex region, n = 9 | smallest triangle / own hull area = α = 0.0640647523…, a root of an explicit irreducible polynomial of degree 14 | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007); value and polynomial were known as records, the proof of optimality is new | — | [10.5281/zenodo.24868606](https://doi.org/10.5281/zenodo.24868606) | proof package and replay receipt: [10.5281/zenodo.24868546](https://doi.org/10.5281/zenodo.24868546) |
-| any convex region, n = 10 | smallest triangle / own hull area = ρ = 0.0519930715…, root of 9088ρ⁴ − 4928ρ³ + 708ρ² − 44ρ + 1 | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007); value and polynomial were known as records, the proof of optimality is new | — | [10.5281/zenodo.24867190](https://doi.org/10.5281/zenodo.24867190) | in the paper record |
+| any convex region, n = 10 | smallest triangle / own hull area = ρ = 0.0519930715…, root of 9088ρ⁴ − 4928ρ³ + 708ρ² − 44ρ + 1 | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007); value and polynomial were known as records, the proof of optimality is new | — | [10.5281/zenodo.25544889](https://doi.org/10.5281/zenodo.25544889) (v1.1; v1.0: [10.5281/zenodo.24867190](https://doi.org/10.5281/zenodo.24867190)) | in the paper record |
 | any convex region, n = 11 | smallest triangle / own hull area = 2/47 = 0.0425531914… | proved (computer-assisted), unique up to affine maps (Cantrell's configuration, 2007: octagon with three interior points, 28 smallest triangles); the configuration was known as a record, the proof of optimality is new | — | [10.5281/zenodo.24883591](https://doi.org/10.5281/zenodo.24883591) | proof package and replay receipt: [10.5281/zenodo.24883557](https://doi.org/10.5281/zenodo.24883557) |
 | any convex region, n = 13 | smallest triangle / own hull area = 0.0309372079216208…, specified exactly by an isolated solution of a polynomial system | proved (computer-assisted), unique up to affine maps and relabeling (ten hull vertices, three interior points, nineteen smallest triangles) | — | [10.5281/zenodo.25130969](https://doi.org/10.5281/zenodo.25130969) | — |
 | three dimensions, n = 6 | smallest tetrahedron / own hull volume = 2/√3 − 1 | proved, unique up to affine maps (octahedral hull); n = 7 and 8 determined in the same paper (computer-assisted) | — | [10.5281/zenodo.24703842](https://doi.org/10.5281/zenodo.24703842) (v3) | in the paper record |
@@ -195,7 +243,7 @@ The PDFs in `papers/` are the versions first released here. The current version 
 29. **Small tetrahedra in a tetrahedron, nine points in space, and seven points in four dimensions.**
     Zenodo: https://doi.org/10.5281/zenodo.25367992 (version 2.0; version 1.0: https://doi.org/10.5281/zenodo.25314368); verification data: https://doi.org/10.5281/zenodo.25314366; eight points in a tetrahedron, verification data for δ₈ = 37/864: https://doi.org/10.5281/zenodo.25367996
 30. **The least minor of optimal Parseval frames and the Heilbronn exponent.**
-    Zenodo: https://doi.org/10.5281/zenodo.25367677
+    Zenodo: https://doi.org/10.5281/zenodo.25546537 (version 1.2; version 1.0: https://doi.org/10.5281/zenodo.25367677)
 31. **Heilbronn's problem for few points in high dimension: exact values in codimension three and the triangle problem in codimension four.**
     Zenodo: https://doi.org/10.5281/zenodo.25382173; verification data: https://doi.org/10.5281/zenodo.25382162
 32. **Eight complex Parseval columns and the square antiprism.**
@@ -205,9 +253,36 @@ The PDFs in `papers/` are the versions first released here. The current version 
 34. **Signed logarithmic certificates and optimal worst-minor designs for nine through twelve real Parseval measurements.**
     Zenodo: https://doi.org/10.5281/zenodo.25139023
 
-Paper 25 is now at version 1.2: https://doi.org/10.5281/zenodo.24961371 (paper), https://doi.org/10.5281/zenodo.24961344 (verification package).
+35. **Erasure-robust Parseval frames: exact max–min minors and the optimality of unbiased bases.**
+    Zenodo: https://doi.org/10.5281/zenodo.24987005
+36. **A shared row and a sharper determinant bound: Eight complex Parseval measurements in dimension three.**
+    Zenodo: https://doi.org/10.5281/zenodo.25221427
+37. **Frames and small triangles: a Parseval bound for the Heilbronn problem.**
+    Zenodo: https://doi.org/10.5281/zenodo.25506754 (version 1.1)
+38. **Collision moments of Parseval frames: sharp constants, equality cases, collision entropy, and the least outcome probability.**
+    Zenodo: https://doi.org/10.5281/zenodo.25505180
+39. **Affine templates for Heilbronn's triangle problem: Four and five points in planar convex bodies.**
+    Zenodo: https://doi.org/10.5281/zenodo.25506241
+40. **Finite transfers between simplex volumes and Grassmannian minors, with first-order certificates for least tile volumes in multigrids.**
+    Zenodo: https://doi.org/10.5281/zenodo.25506184
+41. **The least squared-area share of six, seven and eight planar points.**
+    Zenodo: https://doi.org/10.5281/zenodo.25512390 (version 1.1; version 1.0, six and seven points: https://doi.org/10.5281/zenodo.25505221)
+42. **One extremal problem behind Heilbronn triangles, Parseval frames, Gale diagrams and multigrid tilings.**
+    Zenodo: https://doi.org/10.5281/zenodo.25512716
+43. **Heilbronn's triangle problem in the complex plane C² and the least minor of complex frames.**
+    Zenodo: https://doi.org/10.5281/zenodo.25545046 (version 1.2)
+44. **An explicit saddle point for the likelihood function of the squared Grassmannian.**
+    Zenodo: https://doi.org/10.5281/zenodo.25544533
+45. **Worst-case erasures and the strip problem.**
+    Zenodo: https://doi.org/10.5281/zenodo.25545200
+46. **Balls resting on a table and the least minor of two-row complex Parseval frames.**
+    Zenodo: https://doi.org/10.5281/zenodo.25545733
+47. **A balance law for max–min minors of Parseval frames.**
+    Zenodo: https://doi.org/10.5281/zenodo.25551669
 
-Machine-checked libraries (Lean 4 with Mathlib): HeilbronnLean v1.2.0, https://doi.org/10.5281/zenodo.25315068; FramesLean v1.6.0, https://doi.org/10.5281/zenodo.25314307.
+Later versions: paper 21 (ten points and their convex hull) is at version 1.1, https://doi.org/10.5281/zenodo.25544889. Paper 25 is at version 1.4: https://doi.org/10.5281/zenodo.25250493 (paper), https://doi.org/10.5281/zenodo.25551453 (verification packages, version 1.4.1); version 1.2: https://doi.org/10.5281/zenodo.24961371 (paper), https://doi.org/10.5281/zenodo.24961344 (verification package). Paper 11's verification data is at version 4.1: https://doi.org/10.5281/zenodo.25551554. Paper 27 is at version 1.1: https://doi.org/10.5281/zenodo.25218895 (paper), https://doi.org/10.5281/zenodo.25253180 (verification package, version 1.2).
+
+Machine-checked libraries (Lean 4 with Mathlib): HeilbronnLean v1.2.0, https://doi.org/10.5281/zenodo.25315068 (https://github.com/NERD-NEH007/HeilbronnLean); FramesLean v1.7.0, https://doi.org/10.5281/zenodo.25551615 (https://github.com/NERD-NEH007/FramesLean; version 1.6.0: https://doi.org/10.5281/zenodo.25314307).
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
