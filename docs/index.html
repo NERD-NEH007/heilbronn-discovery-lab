@@ -3,13 +3,287 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Heilbronn Atlas: proved optimal configurations</title>
-<meta http-equiv="refresh" content="0; url=atlas/">
-<link rel="canonical" href="atlas/">
-<script>location.replace("atlas/" + location.hash);</script>
+<title>The smallest triangle</title>
+<meta name="description" content="Drag dots, bend arrows, spin worlds. An interactive tour of Ethan Hendren's proved results on one simple question: how big can the smallest one be?">
+<meta property="og:title" content="The smallest triangle">
+<meta property="og:description" content="A game you can win but never beat. Play your way through the mathematics of the smallest one.">
+<meta property="og:url" content="https://nerd-neh007.github.io/heilbronn-discovery-lab/">
+<link rel="canonical" href="https://nerd-neh007.github.io/heilbronn-discovery-lab/">
+<script>if (/^#c=/.test(location.hash)) location.replace("atlas/" + location.hash); // links shared from the old front page belong to the atlas</script>
+<meta name="theme-color" content="#ffd400">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffd400'/%3E%3Cpath d='M5 26 27 26 16 6Z' fill='%232438d6'/%3E%3Cpath d='M12 24 21 24 17 16Z' fill='%23ff3d62'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,400;0,700;1,400&family=Gabarito:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
-<body style="font:16px/1.5 system-ui,sans-serif;max-width:700px;margin:40px auto;padding:0 16px">
-<p>Opening <a href="atlas/">the Heilbronn Atlas</a>, the explorer of every proved optimal configuration.</p>
-<p>The table of proved results, the older explorers and the data files are on <a href="results.html">the results page</a>.</p>
+<body>
+<a class="skip" href="#play">Skip to the game</a>
+<header class="top" id="top">
+  <a class="brand" href="#play"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 28 29 28 16 4Z" fill="#2438d6"/><path d="M11 26 22 26 17 16Z" fill="#ff3d62"/></svg><span>The smallest triangle</span></a>
+  <nav id="nav" aria-label="Rooms"></nav>
+  <button id="sound" class="round" type="button" aria-pressed="false" title="Turn sound on"><span class="sr">Sound</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="mute" d="m16 9 5 6m0-6-5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</header>
+<main>
+
+<section id="play" class="band yellow" data-room="Play">
+  <div class="wrap hero">
+    <div class="say">
+      <h1>Make the smallest triangle big.</h1>
+      <p class="lede">Drag the blue dots. Every three dots make a triangle, and only the <b class="pinktext">smallest one</b> counts.</p>
+      <div class="score" aria-live="off">
+        <div class="pct"><b id="pct">0</b><i>%</i></div>
+        <p>of the best possible score</p><p id="pctsay"></p>
+        <div class="meter" id="meter" role="img" aria-label="Your score"><span></span><em style="left:90%"></em><em style="left:97%"></em></div><p class="ticks">Bronze at 90%, silver at 97%, gold at the top</p>
+      </div>
+      <div class="tools">
+        <button class="btn solid" id="settle" type="button">Let it settle</button>
+        <button class="btn" id="tries" type="button">Try 50 starts</button>
+        <button class="btn" id="shake" type="button">Shake it up</button>
+        <button class="btn" id="best" type="button">Show the best</button>
+        <button class="btn" id="share" type="button">Challenge a friend</button>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="board" id="board"></div>
+      <p class="cap" id="playcap"></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="levels scroll" id="levels" role="group" aria-label="Choose a level"></div>
+    <p class="care"><b>Why would anyone care?</b> The same question decides how well a set of sensors copes when some of them fail. <a href="#arrows">See a storm hit five sensors</a></p>
+  </div>
+  <div class="win" id="win" hidden role="status"></div>
+</section>
+
+<section id="why" class="band white" data-room="Why it stops">
+  <div class="wrap two">
+    <div>
+      <h2>Why does it stop there?</h2>
+      <p>Think of each smallest triangle as a little balloon trying to grow. It pushes on the dots at its corners.</p>
+      <p>At the best arrangement the pushes on every dot that is free to move cancel. Nothing can move without squeezing one of the smallest triangles. Drag a dot and the pushes stop cancelling: the loop of arrows breaks open.</p>
+      <p><b>Balance is a clue, not a proof.</b> A lower hilltop is in balance too. The next room shows a real proof.</p>
+      <div class="gauge"><span id="gapbar"></span></div>
+      <p class="big" id="gapsay">In balance</p>
+      <button class="btn" id="whyreset" type="button">Put it back</button>
+      <details><summary>The actual math</summary>
+        <p>At a best arrangement there are weights, none negative, on the tied smallest triangles so that the weighted gradients of their areas add to zero at every dot inside the shape. (A dot on a wall is also pushed by the wall.) That much is a standard first-order condition. For the arrows further down this page the same condition becomes a matrix identity, <b>the balance law</b>, and that form is also checked line by line by the proof assistant Lean.</p>
+        <p>Balance alone does not make an arrangement the best. For six arrows in space, an arrangement built from a hexagon is perfectly balanced and still loses to the axes of a twenty-sided die. Closing that gap is what the proofs are for.</p>
+        <p class="src" data-cite="balance"></p>
+      </details>
+    </div>
+    <div class="stage"><div class="board" id="whyboard"></div>
+      <div class="loops" id="loops"></div></div>
+  </div>
+</section>
+
+<section id="proof" class="band blue" data-room="Prove it">
+  <div class="wrap two flip">
+    <div>
+      <h2>How can anyone be sure?</h2>
+      <p>You can't try every arrangement one at a time. There are infinitely many. But you can rule out <b>whole regions</b> at once.</p>
+      <p>Three dots sit in the corners. Somebody claims they can place a fourth dot so that every triangle is big. Let's prove them wrong. Cut the triangle into tiles. If the claim fails no matter where the dot sits in a tile, cross that tile out. When no tiles are left, the claim is dead. That is a proof.</p>
+      <label class="slide"><span>“I can make every triangle at least <output id="claimout">35.0%</output> of the whole.”</span>
+        <input id="claim" type="range" min="25" max="45" step="0.5" value="35"></label>
+      <div class="tools">
+        <button class="btn solid" id="cut" type="button">Cut and cross out</button>
+        <button class="btn" id="cutrun" type="button">Keep going</button>
+        <button class="btn" id="cutreset" type="button">Start again</button>
+      </div>
+      <p class="big" id="proofsay" aria-live="polite">One big tile. Nothing ruled out yet.</p>
+      <details><summary>The actual math</summary>
+        <p>The dot splits the triangle into three smaller ones, whose areas add to the whole. Each area changes evenly as the dot moves, so its largest value on a tile is at a tile corner. That makes the test exact, not a guess. The true limit is one third, reached only at the center.</p>
+        <p>Set the claim to 33% and some tiles survive forever, because 33% really can be done. Set it just above one third and every tile falls, but it takes more and more cuts. The big computer proofs share this idea, ruling out whole regions, but move many dots at once and use much sharper tests, checked with exact or rigorous arithmetic.</p>
+        <p class="src" data-cite="anchored"></p>
+      </details>
+    </div>
+    <div class="stage"><canvas id="cutcanvas" class="cutcanvas" role="img" aria-label="A triangle being cut into tiles; ruled-out tiles turn dark"></canvas>
+      <p class="cap key"><i class="alive"></i>could still work <i class="gone"></i>crossed out. Tap any tile to see why.</p>
+      <p class="cap strong" id="tilewhy"></p></div>
+  </div>
+</section>
+
+<section id="wall" class="band white" data-room="The winners">
+  <div class="wrap">
+    <div class="headrow"><div><h2>The proven winners</h2>
+      <p>Every poster is an arrangement that can never be beaten under its own rules. The colored triangles all tie for smallest. Tap one to look closer.</p></div>
+      <div class="chips" id="filters" role="group" aria-label="Filter by shape"></div></div>
+    <div class="posters" id="posters"></div>
+  </div>
+</section>
+
+<section id="solid" class="band pink" data-room="3D">
+  <div class="wrap two flip">
+    <div>
+      <h2>Now in three dimensions</h2>
+      <p class="same">Same game: the smallest one decides.</p>
+      <p>Four dots in space make a pyramid. Drag the blue dots and make the smallest pyramid as big a part of the whole solid as you can. Drag the background to spin it.</p>
+      <div class="chips" id="solidchips" role="group" aria-label="How many"></div>
+      <div class="score small"><div class="pct"><b id="solidpct">0</b><i>%</i></div><p>of the best possible</p><div class="meter" id="solidmeter"><span></span></div></div>
+      <p class="big" id="solidsay" aria-live="off"></p><p id="solidtext"></p>
+      <div class="tools"><button class="btn solid" id="solidgo" type="button">Let it climb</button><button class="btn" id="solidmany" type="button">Try 30 starts</button><button class="btn" id="solidscatter" type="button">Scatter</button><button class="btn" id="solidbest" type="button">Show the winner</button><button class="btn" id="solidnext" type="button" hidden></button></div>
+      <details><summary>The actual math</summary><div id="solidmath"></div></details>
+    </div>
+    <div class="stage"><canvas id="solidcanvas" class="spin" tabindex="0" role="img" aria-label="A rotating solid with its smallest pyramids highlighted"></canvas></div>
+  </div>
+</section>
+
+<section id="arrows" class="band white" data-room="Arrows">
+  <div class="wrap">
+    <h2>Swap the dots for arrows</h2>
+    <p class="same">Same game: the smallest one decides.</p>
+    <p class="lede">Each arrow is a sensor that takes one measurement. A storm wipes out all but two of them. Can you still rebuild the picture? Messages sent in pieces face the same worry: whatever arrives has to be enough.</p>
+    <div class="three">
+      <div class="stage"><div class="board sq" id="fan"></div><p class="cap" id="fancap"></p></div>
+      <div class="stage heartbox"><div class="seg" role="group" aria-label="Weather"><button type="button" id="stormnone" aria-pressed="true">All working</button><button type="button" id="stormworst" aria-pressed="false">Worst storm</button><button type="button" id="stormrand" aria-pressed="false">Random storm</button></div><canvas id="heart" class="heart" role="img" aria-label="A heart rebuilt from two noisy measurements"></canvas><p class="cap" id="heartcap"></p></div>
+      <div>
+        <div class="score small"><div class="pct"><b id="fanpct">0</b><i>%</i></div><p>your worst storm, compared with the best anyone can do</p><div class="meter" id="fanmeter"><span></span></div></div>
+        <label class="slide"><span>Sensors: <output id="fannout">5</output></span><input id="fann" type="range" min="3" max="9" value="5"></label>
+        <div class="tools">
+          <button class="btn solid" id="fanbest" type="button">Spread them evenly</button>
+          <button class="btn" id="fanmess" type="button">Mess them up</button>
+        </div>
+        <div class="tools">
+        </div>
+      </div>
+    </div>
+    <details><summary>The actual math</summary>
+      <p>Put the arrows in the columns of a 2 × n matrix. Twice the area of the triangle between two arrows is a 2 × 2 minor. Square all of them, scale so they add up to one, and ask how large the smallest can be. In the plane the answer is (4/n²)·sin²(π/n), reached only by equally spaced lines of equal length, or a stretched copy of them. It is proved for every n. If a pair has a tiny minor, rebuilding from that pair multiplies the noise.</p>
+      <p>This is a close relative of the question about dots. Write each dot (x, y) as the arrow (1, x, y) and triangle areas become 3 × 3 minors.</p>
+      <p class="src" data-cite="real2"></p>
+    </details>
+  </div>
+</section>
+
+<section id="floor" class="fullbleed" data-room="Tilings">
+  <canvas id="tiles" tabindex="0" role="img" aria-label="An endless tiling that never repeats; drag to explore"></canvas>
+  <div class="floorcard">
+    <h2>The same arrows lay a floor</h2>
+    <p class="same">Same game: the smallest one decides.</p>
+    <p>Every fan of arrows lays a floor, and an evenly spread fan lays one that never repeats. Count each tile shape and the way it faces: the <b class="pinktext">rarest one</b> covers <b id="rare">5.5%</b> of the floor.</p>
+    <p>However you turn the arrows, the rarest tile of a floor made this way covers at most <b id="rarebest">5.5%</b>. That is proved, and only evenly spread arrows, or a stretched copy of them, reach it.</p>
+    <label class="slide"><span>Directions: <output id="tnout">5</output></span><input id="tn" type="range" min="4" max="9" value="5"></label>
+    <label class="slide"><span>Bend one direction</span><input id="tbend" type="range" min="-100" max="100" value="0"></label>
+    <p class="cap">Drag the floor to wander. It goes on forever.</p>
+    <details><summary>The actual math</summary><p>The tiles come from de Bruijn's grid method. A tile type covers a share of the plane equal to its squared minor, so the rarest tile is the smallest minor again. With five even directions this is the slope of the Penrose tilings.</p><p class="src" data-cite="tiling"></p></details>
+  </div>
+</section>
+
+<section id="globe" class="band night" data-room="The globe">
+  <div class="wrap two">
+    <div>
+      <h2>Spots on a globe</h2>
+      <p class="same">Same game: the smallest one decides.</p>
+      <p>Some measurements in physics can be drawn as spots on a globe. Keep every pair as far apart as you can. A <b>big</b> spot is allowed to stand closer to its neighbors than a small one.</p>
+      <div class="chips" id="globechips" role="group" aria-label="How many"></div>
+      <div class="score small"><div class="pct"><b id="globepct">0</b><i>%</i></div><p>of the best possible</p><div class="meter" id="globemeter"><span></span></div></div>
+      <p class="big" id="globesay" aria-live="off"></p><p id="globetext"></p>
+      <div class="tools"><button class="btn solid" id="globego" type="button">Let it climb</button><button class="btn" id="globescatter" type="button">Scatter</button><button class="btn" id="globebest" type="button">Show the winner</button><button class="btn" id="globenext" type="button" hidden></button></div>
+      <details><summary>The actual math</summary><div id="globemath"></div></details>
+    </div>
+    <div class="stage"><canvas id="globecanvas" class="spin" tabindex="0" role="img" aria-label="Spots on a rotating globe, with the closest pairs joined"></canvas></div>
+  </div>
+</section>
+
+<section id="axes" class="band white" data-room="Lines">
+  <div class="wrap two flip">
+    <div>
+      <h2>Lines through space</h2>
+      <p class="same">Same game: the smallest one decides.</p>
+      <p>Now the arrows point anywhere in space. Any three of them span a slanted box. Turn the lines so that even the smallest box is roomy. Some winners hide inside dice you may know.</p>
+      <div class="chips" id="axeschips" role="group" aria-label="How many"></div>
+      <div class="score small"><div class="pct"><b id="axespct">0</b><i>%</i></div><p>of the best possible</p><div class="meter" id="axesmeter"><span></span></div></div>
+      <p class="big" id="axessay" aria-live="off"></p><p id="axestext"></p>
+      <div class="tools"><button class="btn solid" id="axesgo" type="button">Let it climb</button><button class="btn" id="axesmany" type="button">Try 30 starts</button><button class="btn" id="axesscatter" type="button">Scatter</button><button class="btn" id="axesbest" type="button">Show the winner</button><button class="btn" id="axesnext" type="button" hidden></button></div>
+      <details><summary>The actual math</summary><div id="axesmath"></div></details>
+    </div>
+    <div class="stage"><canvas id="axescanvas" class="spin" tabindex="0" role="img" aria-label="Lines through a point in space with one of the smallest boxes shaded"></canvas></div>
+  </div>
+</section>
+
+<section id="table" class="band pink" data-room="Balls">
+  <div class="wrap two">
+    <div>
+      <h2>Balls on a table</h2>
+      <p>Rest balls on a table without squeezing them. Small ones can tuck in under big ones. To keep it fair, small balls earn more: half the width, double the points.</p>
+      <div id="ballask"><p class="big">Can a clever mix of sizes beat equal balls?</p><div class="tools"><button class="btn solid" id="ballyes" type="button">Yes, mix them</button><button class="btn solid" id="ballno" type="button">No, equal wins</button></div></div>
+      <div id="ballrest" hidden><p><b id="ballanswer"></b> No repeating pattern beats equal balls in a honeycomb, however wildly the sizes vary. That is proved. It is a close cousin of the spots on the globe.</p>
+      <div class="chips" id="ballchips" role="group" aria-label="Arrangement"></div>
+      <p class="big" id="ballsay"></p><p id="balltext"></p><div class="fair" id="ballfair"><p>Points, compared with the honeycomb</p><div class="meter" id="ballmeter"><span></span></div></div></div>
+      <details><summary>The actual math</summary><p>Two balls on a table touch exactly when the squared distance between their contact points equals the product of their diameters. For a repeating arrangement with N balls of diameters h₁, …, h_N in each period of area A, the theorem says A·(1/h₁ + … + 1/h_N)² ≥ (√3/2)·N³, with equality only for equal balls in the honeycomb. “Efficient” above is the right side divided by the left.</p><p>The proof uses a computer for four inequalities, checked with interval arithmetic.</p><p class="src" data-cite="balls"></p></details>
+    </div>
+    <div class="stage"><canvas id="ballcanvas" class="spin" tabindex="0" role="img" aria-label="Balls resting on a table, seen in three dimensions"></canvas></div>
+  </div>
+</section>
+
+<section id="nothree" class="band white" data-room="No three in a row">
+  <div class="wrap two flip">
+    <div>
+      <h2>No three in a row</h2>
+      <p>What if the smallest triangle just has to be <b>something</b>? Fill the board with stones so that no three ever line up. Every stone brings its mirror images along.</p>
+      <div class="chips" id="n3chips" role="group" aria-label="Board size"></div>
+      <p class="big" id="n3say" aria-live="polite"></p><p id="n3text"></p>
+      <div class="tools"><button class="btn solid" id="n3solve" type="button">What is the most?</button><button class="btn" id="n3clear" type="button">Clear</button></div>
+      <label class="slide"><span>See the proven champions on huge boards</span><input id="n3big" type="range" min="0" max="17" value="0"></label>
+      <details><summary>The actual math</summary><p>This is the no-three-in-line problem, restricted to sets with all eight symmetries of the square. For every odd side from 41 to 71, and for 48, the largest such set is known exactly. On these big boards, larger sets exist without the symmetry rule. Two stones per row is the ceiling.</p><p class="src" data-cite="no3"></p></details>
+    </div>
+    <div class="stage"><canvas id="n3canvas" class="spin tap" tabindex="0" role="img" aria-label="A board of squares; tap to place stones"></canvas></div>
+  </div>
+</section>
+
+<section id="sure" class="band yellow" data-room="How sure?">
+  <div class="wrap">
+    <h2>How sure is sure?</h2>
+    <p class="lede">There are three kinds of proof here. All three are real proofs. They differ in who can check them, and how.</p>
+    <div class="stamps">
+      <div class="stamp"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M24 92 78 30l14 12-54 62-18 6z" fill="#2438d6"/><path d="m78 30 8-9 14 12-8 9z" fill="#ff3d62"/><path d="M20 110h80" stroke="#10163a" stroke-width="5" stroke-linecap="round"/></svg><h3>Pen and paper</h3><p>A person can follow every step on the page.</p></div>
+      <div class="stamp"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M14 104h92L60 20z" fill="#2438d6"/><path d="M37 62h46M26 83h68M60 20v84M37 62l23 42 23-42" stroke="#ffd400" stroke-width="4" fill="none"/></svg><h3>Computer, rigorous arithmetic</h3><p>The machine rules out every case, using exact numbers or bounds that are always rounded to the safe side. The programs and data are public, so you can run them again.</p></div>
+      <div class="stamp"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="46" fill="#2438d6"/><path d="m36 62 17 18 33-40" stroke="#fff" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Checked by Lean</h3><p>Lean is a program that checks proofs. It accepts a step only when it follows from the rules.</p></div>
+    </div>
+    <div class="headrow"><h2 class="mid">Results you can look up</h2>
+      <label class="find"><span class="sr">Search results</span><input id="find" type="search" placeholder="Try: 9 dots" autocomplete="off"></label></div>
+    <div class="chips" id="kinds" role="group" aria-label="Filter by kind of proof"></div>
+    <div class="results" id="results"></div>
+    <div class="tools"><button class="btn solid" id="more" type="button"></button></div>
+  </div>
+</section>
+
+<section id="open" class="band blue" data-room="Still open">
+  <div class="wrap">
+    <h2>Doors nobody has opened</h2>
+    <p class="lede">As far as we could find, nobody has answered these. Tap a door.</p>
+    <div class="doors" id="doors"></div>
+    <div class="tools"><button class="btn" id="moredoors" type="button">Show the harder ones</button></div>
+    <p class="src" data-cite="open"></p>
+  </div>
+</section>
+
+<section id="end" class="band yellow">
+  <div class="wrap ending">
+    <h2>One question, many worlds</h2>
+    <p class="lede">You started with dots in a triangle. The same kind of question, how big can the smallest one be, ran through arrows, floors, globes, lines and even balls on a table. Some of the answers are now proved. The next one is still out there.</p>
+    <div class="tools"><button class="btn solid" id="again" type="button">Play again</button></div>
+  </div>
+</section>
+</main>
+<footer class="band white foot">
+  <div class="wrap">
+    <p><b>Ethan Hendren</b>, independent researcher. Everything called proved on this page is in a public paper. When a computer did part of the proof, its data are public too. The papers are preprints: anyone can check them, and corrections are welcome.</p>
+    <p class="links"><a href="atlas/">The detailed atlas</a><a href="results.html">Data files</a><a href="https://github.com/NERD-NEH007/heilbronn-discovery-lab">Code on GitHub</a><a href="https://math.tejstead.com/heilbronn">Record tables by Tej Stead</a></p>
+    <p class="small" id="passport"></p>
+  </div>
+</footer>
+<dialog id="viewer" aria-labelledby="vtitle"><div class="vbox"><button class="round close" id="vclose" type="button"><span class="sr">Close</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button><div class="board" id="vboard"></div><div id="vinfo"></div></div></dialog>
+<canvas id="confetti" aria-hidden="true"></canvas>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data/data.js"></script>
+<script src="js/core.js"></script>
+<script src="js/play.js"></script>
+<script src="js/rooms.js"></script>
+<script src="js/climbs.js"></script>
+<script src="js/worlds.js"></script>
+<script src="js/table.js"></script>
+<script src="js/nothree.js"></script>
+<script src="js/library.js"></script>
 </body>
 </html>

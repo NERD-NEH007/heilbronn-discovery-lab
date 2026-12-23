@@ -1,5 +1,7 @@
 # Heilbronn discovery lab
 
+**[Play the interactive explorer](https://nerd-neh007.github.io/heilbronn-discovery-lab/)**: the ideas and the proved results, no mathematics needed.
+
 Papers, data and verification code on Heilbronn's triangle problem and its relatives: place n points in a region so
 that the smallest triangle they span is as large as possible. The question is studied here in the square, the
 triangle, the disk, arbitrary convex regions and higher dimensions, and for Parseval frames, where the triangle areas
@@ -42,7 +44,7 @@ certificates and a checker that replays them in exact arithmetic are published t
 - **Square, n = 9, proved (computer-assisted).** H(9) = (9√65 − 55)/320: an independent second proof ([10.5281/zenodo.24703811](https://doi.org/10.5281/zenodo.24703811)); the first exact proof is
   Orden's (10 November 2026).
 
-**Interactive explorers** (proved and published results only, data checked against pinned fingerprints): https://nerd-neh007.github.io/heilbronn-discovery-lab/
+**Interactive explorers** (proved and published results only): [the explorer](https://nerd-neh007.github.io/heilbronn-discovery-lab/), a tour for everyone; [the Heilbronn Atlas](https://nerd-neh007.github.io/heilbronn-discovery-lab/atlas/), with a sandbox and a map of each proof, data checked against pinned fingerprints; [papers and data files](https://nerd-neh007.github.io/heilbronn-discovery-lab/results.html)
 
 ## Recent
 
