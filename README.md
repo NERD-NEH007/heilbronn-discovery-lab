@@ -38,8 +38,17 @@ certificates and a checker that replays them in exact arithmetic are published t
   and canonical multigrid tilings are slices or dual readings of one extremal problem on the Grassmannian
   ([10.5281/zenodo.25512716](https://doi.org/10.5281/zenodo.25512716)). A balance law holds at its optima: at every local maximizer the orthogonal projection is a convex
   combination of the oblique projections attached to the tied minors ([10.5281/zenodo.25551669](https://doi.org/10.5281/zenodo.25551669)).
-- **Machine-checked in Lean 4 with Mathlib.** FramesLean v1.7.0 ([10.5281/zenodo.25551615](https://doi.org/10.5281/zenodo.25551615);
-  https://github.com/NERD-NEH007/FramesLean) and HeilbronnLean v1.2.0 ([10.5281/zenodo.25315068](https://doi.org/10.5281/zenodo.25315068);
+- **Frames: which one best survives the worst loss?** A Parseval frame spreads a signal over n vectors; its least minor
+  measures the worst case when all but r of them are lost. The same balance condition holds for flags and spinors, where
+  exact values are proved ([10.5281/zenodo.25578286](https://doi.org/10.5281/zenodo.25578286)). For real frames with three rows, one weighted product
+  of the tied minors certifies the best frame of every cell up to eight columns, and fails in an explicit cell at nine
+  (computer-assisted, [10.5281/zenodo.25582327](https://doi.org/10.5281/zenodo.25582327)). An invitation to the subject, with fifteen open problems:
+  *Max–min Plücker coordinates* ([10.5281/zenodo.25571137](https://doi.org/10.5281/zenodo.25571137)).
+- **FramesLean: the frames results, machine-checked in Lean 4 with Mathlib.** Version 1.8.0 ([10.5281/zenodo.25619100](https://doi.org/10.5281/zenodo.25619100);
+  https://github.com/NERD-NEH007/FramesLean) adds nine folders. Among the results checked so far: the value 1/24 for six
+  vectors in complex dimension three, the balance law, the bounds 2/n³ and 16(n − 1)/n⁴ for complex two-row frames with
+  n columns, and the values 1/16 and 1/9 for the real and complex full flags in dimension three. The library's README states
+  what each folder proves and which results are conditional. For Heilbronn-type problems: HeilbronnLean v1.2.0 ([10.5281/zenodo.25315068](https://doi.org/10.5281/zenodo.25315068);
   https://github.com/NERD-NEH007/HeilbronnLean).
 - **Square, n = 9, proved (computer-assisted).** H(9) = (9√65 − 55)/320: an independent second proof ([10.5281/zenodo.24703811](https://doi.org/10.5281/zenodo.24703811)); the first exact proof is
   Orden's (10 November 2026).
@@ -48,6 +57,10 @@ certificates and a checker that replays them in exact arithmetic are published t
 
 ## Recent
 
+- 2026-12-24: FramesLean v1.8.0 ([10.5281/zenodo.25619100](https://doi.org/10.5281/zenodo.25619100)): nine folders added, on Lean 4.33.1.
+- 2026-12-23: *Max–min Plücker coordinates* ([10.5281/zenodo.25571137](https://doi.org/10.5281/zenodo.25571137)); *Balance laws for max–min
+  problems on orbits: two classes, flags and spinors* ([10.5281/zenodo.25578286](https://doi.org/10.5281/zenodo.25578286)); *The three-row law:
+  true through eight columns, false at nine* ([10.5281/zenodo.25582327](https://doi.org/10.5281/zenodo.25582327)).
 - 2026-12-23: *A balance law for max–min minors of Parseval frames* ([10.5281/zenodo.25551669](https://doi.org/10.5281/zenodo.25551669)) and FramesLean v1.7.0
   ([10.5281/zenodo.25551615](https://doi.org/10.5281/zenodo.25551615)).
 - 2026-12-22: *One extremal problem behind Heilbronn triangles, Parseval frames, Gale diagrams and multigrid
@@ -281,10 +294,16 @@ The PDFs in `papers/` are the versions first released here. The current version 
     Zenodo: https://doi.org/10.5281/zenodo.25545733
 47. **A balance law for max–min minors of Parseval frames.**
     Zenodo: https://doi.org/10.5281/zenodo.25551669
+48. **Max–min Plücker coordinates.**
+    Zenodo: https://doi.org/10.5281/zenodo.25571137
+49. **Balance laws for max–min problems on orbits: two classes, flags and spinors.**
+    Zenodo: https://doi.org/10.5281/zenodo.25578286
+50. **The three-row law: true through eight columns, false at nine.**
+    Zenodo: https://doi.org/10.5281/zenodo.25582327
 
 Later versions: paper 21 (ten points and their convex hull) is at version 1.1, https://doi.org/10.5281/zenodo.25544889. Paper 25 is at version 1.4: https://doi.org/10.5281/zenodo.25250493 (paper), https://doi.org/10.5281/zenodo.25551453 (verification packages, version 1.4.1); version 1.2: https://doi.org/10.5281/zenodo.24961371 (paper), https://doi.org/10.5281/zenodo.24961344 (verification package). Paper 11's verification data is at version 4.1: https://doi.org/10.5281/zenodo.25551554. Paper 27 is at version 1.1: https://doi.org/10.5281/zenodo.25218895 (paper), https://doi.org/10.5281/zenodo.25253180 (verification package, version 1.2).
 
-Machine-checked libraries (Lean 4 with Mathlib): HeilbronnLean v1.2.0, https://doi.org/10.5281/zenodo.25315068 (https://github.com/NERD-NEH007/HeilbronnLean); FramesLean v1.7.0, https://doi.org/10.5281/zenodo.25551615 (https://github.com/NERD-NEH007/FramesLean; version 1.6.0: https://doi.org/10.5281/zenodo.25314307).
+Machine-checked libraries (Lean 4 with Mathlib): HeilbronnLean v1.2.0, https://doi.org/10.5281/zenodo.25315068 (https://github.com/NERD-NEH007/HeilbronnLean); FramesLean v1.8.0, https://doi.org/10.5281/zenodo.25619100 (https://github.com/NERD-NEH007/FramesLean; version 1.7.0: https://doi.org/10.5281/zenodo.25551615; version 1.6.0: https://doi.org/10.5281/zenodo.25314307).
 
 Further dated SHA-256 commitments (fingerprints of manuscripts whose text is to follow):
 https://doi.org/10.5281/zenodo.24498064 (crossed parallel links), https://doi.org/10.5281/zenodo.24517772 (rank drops
